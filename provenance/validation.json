@@ -1,0 +1,148 @@
+{
+  "status": "passed",
+  "checked_at_utc": "2026-12-04T12:48:56.849404+00:00",
+  "python_version": "3.14.4",
+  "arithmetic": "exact integers, rational Fractions, and finite fields",
+  "steps": [
+    {
+      "command": [
+        "python3",
+        "-B",
+        "scripts/solve_q1.py",
+        "--output",
+        ".artifacts/regenerated-q1.json"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "python3",
+        "-B",
+        "scripts/verify_q1.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "python3",
+        "-B",
+        "scripts/check_q1_rejections.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "python3",
+        "-B",
+        "scripts/check_binary_fiber_degree.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "python3",
+        "-B",
+        "scripts/check_binary_geometric_obstruction.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "python3",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "python3",
+        "-B",
+        "scripts/check_workspace.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "python3",
+        "-B",
+        "scripts/check_publication.py"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "source_sha256": {
+    "AGENTS.md": "411abfb28838047a93bc0f3f11a21b04be63c4975d038053668763ce31252d3d",
+    "PROGRESS.md": "a5f570edf2fd463d6b4aa4dc0012e3e8083c501ac1db65bce33c52a3ce0434bb",
+    "README.md": "4189c641555cde37b3004e1ca87f0d628c2c246e8695a792931d4a2415bc2ae9",
+    "README.zh-CN.md": "ebe6fe84cadf846cba1f8646a71a563365b354db7aa2550d33f8c01f93e4a819",
+    "docs/PUBLICATION_POLICY.md": "4e6ebeb2326279613330a0628646654574f765f6e345440291f0e3a2486bdabd",
+    "docs/REFERENCES.md": "8de0199e059a12545db02b273d8dcf73d778f07f9d04cee08e0f616cb6f0b1bc",
+    "docs/REPRODUCING.md": "08e945b0ef2f412d47dd13ef9787125a23ffff2f852f479cfbe6e16985290d93",
+    "docs/RIGHTS.md": "d96839abde69c6927395b963582dc713c29f6b2bc6216691d90d80dcb545a5eb",
+    "docs/STATUS.md": "8fb0d81968cebe3d8b5ef06059916f6df72893828dcacae366a8ef9f351440e3",
+    "provenance/PUBLICATION_LOG.md": "5c82442da6e25d8389b791fb603ae5199630ac150a407f3109ac3c13a7f52c34",
+    "research/first-question.zh-CN.md": "1dde88fcae446336e0394ba15cef521f2973bbe9e2e73fc7f0bf9cf7353f6e05",
+    "research/q1/certificate.json": "1a791d33854be3eadcb630c939e3b78a3da862b20de53aae26cbe54355b388e2",
+    "research/q1/independent-review.zh-CN.md": "e5084e310cd05af3bb21b941c8fc60a7cae749d758806e162b5f6e362ff2bad3",
+    "research/q1/result.zh-CN.md": "d1fcd62e5d92231816c73f90d115170c6107692af0fccf198d5753eca6577a0d",
+    "research/q2/degree-tradeoff.zh-CN.md": "d623e37fee6a21a697717853622c098773ae78b8cbcca944b921ec04b03e7abf",
+    "research/q2/geometric-obstruction.zh-CN.md": "62d3bc8b4f1b3fc2669c7c8554ac011d05a4c65dafe481ea25d54dd43ed0696a",
+    "research/q2/review.zh-CN.md": "9bf2fc4884829ea55388472e7595397bddf8438af46a6939a6b018bdf30bbe17",
+    "scripts/check_binary_fiber_degree.py": "928f895efd90c1b66c4cd96ead9e03576cf79c43696448124231d84fd33ae3cf",
+    "scripts/check_binary_geometric_obstruction.py": "9510d439f62ba6986e4aad9a1b550b9aa5551bbe42d01b7df3a54ad18513a663",
+    "scripts/check_publication.py": "b08af64bdc0feba18693d10d09584b3eac3c4cfb0dbabe80ecf6db977f2efb35",
+    "scripts/check_q1_rejections.py": "5212483550f9ad4a4b821f9d7495d5f39f6b103b228f0a0fe8d0aae9c1c5c11a",
+    "scripts/check_workspace.py": "169eb3d5719e0360dfffc3d392971274144c381841842835a3a58224fa8431db",
+    "scripts/solve_q1.py": "4ba912aa9f848481d60521c3427fbca25736995e909f102de779cada8ac730ee",
+    "scripts/validate_release.py": "8285322fbcee41a08225f74c1f941c40df3d62713269d0332bda703d0284991d",
+    "scripts/verify_q1.py": "c771ee60a502705842c9bab5faedeb41790c6eb337fa8d6e923fe37b03c6a829",
+    "tests/test_publication.py": "8883b0bcba1a987bf2cb7f4eb5c6dfcc0fd8b6b0df68a987da9146e054d32824"
+  },
+  "formal_proof_replay": false,
+  "general_P_vs_NP_proof": false,
+  "finite_checks_are_all_parameter_proofs": false,
+  "q2_evaluation_helpers_shared": true,
+  "regenerated_q1_certificate_identical": true,
+  "post_audit_publication_review": {
+    "checked_at_utc": "2026-12-04T12:52:51.517641+00:00",
+    "changes_since_finite_audits": "Documentation scope and dependency clarifications, plus local pre-push receipt persistence. Mathematical inputs and all five imported mathematical scripts are unchanged.",
+    "steps": [
+      {
+        "command": [
+          "python3",
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-v"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python3",
+          "-B",
+          "scripts/check_workspace.py"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "python3",
+          "-B",
+          "scripts/check_publication.py"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "additional_independent_automated_source_review": "Core Q1/Q2 arguments accepted within their specified models; no external peer-review or formal-proof claim."
+  }
+}

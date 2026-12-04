@@ -1,0 +1,66 @@
+{
+  "checked_at": "2026-12-04T20:48:57.582472+08:00",
+  "status": "passed",
+  "certificate_sha256": "1a791d33854be3eadcb630c939e3b78a3da862b20de53aae26cbe54355b388e2",
+  "arithmetic": "integers, rational Fractions and F_101",
+  "solver_imported": false,
+  "general_P_vs_NP_proof": false,
+  "cases": [
+    {
+      "k": 4,
+      "positions": 70,
+      "basis_rank_mod101": 70,
+      "eigenvector_equations_checked": 9800,
+      "parameter_count": 265,
+      "minimum_bits": 70,
+      "minimizers": [
+        [
+          1,
+          -1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "optimal_encoders_verified": 3,
+      "nonzero_b1_principal_minor_bit_lower_bound": 75,
+      "minimum_bits_with_b1_nonzero": 110
+    },
+    {
+      "k": 5,
+      "positions": 252,
+      "basis_rank_mod101": 252,
+      "eigenvector_equations_checked": 127008,
+      "parameter_count": 265,
+      "minimum_bits": 252,
+      "minimizers": [
+        [
+          1,
+          -1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "optimal_encoders_verified": 3,
+      "nonzero_b1_principal_minor_bit_lower_bound": 280,
+      "minimum_bits_with_b1_nonzero": 435
+    }
+  ]
+}

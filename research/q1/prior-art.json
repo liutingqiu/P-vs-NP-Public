@@ -1,0 +1,12 @@
+{
+  "as_of": "2026-12-04",
+  "purpose": "Classical-method attribution for the selected Q1 result; no originality guarantee.",
+  "primary_source": "S36",
+  "inspected_version": "arXiv:1406.0142v2, 2022-03-14; body dated 2022-03-15",
+  "archived_pdf_sha256": "0505a5a2f0a9adf4f52d59e004294a184554f0a69aff11b985f3a020d6fde14b",
+  "actually_read_pdf_pages": [4, 5, 10, 12],
+  "reference_scope": "docs/REFERENCES.md",
+  "conclusion": "Pair-product harmonic bases and common Johnson eigenspaces are classical. The finite cost objective is explicitly restricted; no general minrank improvement, SAT time bound, comprehensive priority review, or full-preprint endorsement is claimed.",
+  "full_paper_proof_audited": false,
+  "pdf_redistributed": false
+}

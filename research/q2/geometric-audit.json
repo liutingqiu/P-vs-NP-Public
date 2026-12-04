@@ -1,0 +1,64 @@
+{
+  "checked_at": "2026-12-04T20:48:58.908619+08:00",
+  "status": "passed",
+  "script_sha256": "9510d439f62ba6986e4aad9a1b550b9aa5551bbe42d01b7df3a54ad18513a663",
+  "shared_evaluation_helper_sha256": "928f895efd90c1b66c4cd96ead9e03576cf79c43696448124231d84fd33ae3cf",
+  "scope": "Finite k=2 audit; helper reused from degree audit; not an independent formal proof or general P-vs-NP result",
+  "cases": [
+    {
+      "k": 2,
+      "q": 0,
+      "row_spaces_examined": 2825,
+      "all_targets_recoverable": 16
+    },
+    {
+      "k": 2,
+      "q": 1,
+      "row_spaces_examined": 2825,
+      "all_targets_recoverable": 1330
+    }
+  ],
+  "active_coordinate_subsets_per_row_space": 16,
+  "recoverable_active_coordinate_cases_checked": 21280,
+  "selected_exact_rational_evaluation_checks": [
+    {
+      "name": "all-bit parity",
+      "rank": 1,
+      "minimal_weights": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "fiber_checks": 12
+    },
+    {
+      "name": "complement-pair parities",
+      "rank": 3,
+      "minimal_weights": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fiber_checks": 48
+    },
+    {
+      "name": "full advice",
+      "rank": 6,
+      "minimal_weights": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fiber_checks": 384
+    }
+  ]
+}

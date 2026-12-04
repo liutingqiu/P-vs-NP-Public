@@ -1,0 +1,37 @@
+{
+  "checked_at": "2026-12-04T20:48:57.877130+08:00",
+  "status": "passed",
+  "script_sha256": "928f895efd90c1b66c4cd96ead9e03576cf79c43696448124231d84fd33ae3cf",
+  "arithmetic": "Exact rational evaluation-column elimination, literal Boolean inputs",
+  "scope": "Finite audit only; does not prove the all-length theorem or P vs NP",
+  "cases": [
+    {
+      "n": 1,
+      "row_spaces": 2,
+      "fiber_target_allowed_checks": 3,
+      "recoverable_row_spaces_with_rate_degree_bound": 1
+    },
+    {
+      "n": 2,
+      "row_spaces": 5,
+      "fiber_target_allowed_checks": 44,
+      "recoverable_row_spaces_with_rate_degree_bound": 2
+    },
+    {
+      "n": 3,
+      "row_spaces": 16,
+      "fiber_target_allowed_checks": 612,
+      "recoverable_row_spaces_with_rate_degree_bound": 6
+    },
+    {
+      "n": 4,
+      "row_spaces": 67,
+      "fiber_target_allowed_checks": 9824,
+      "recoverable_row_spaces_with_rate_degree_bound": 26
+    }
+  ],
+  "tight_two_parity_blocks_n6_rank2_degree2": {
+    "fiber_target_allowed_checks": 24,
+    "rate_degree_bound_checked": true
+  }
+}

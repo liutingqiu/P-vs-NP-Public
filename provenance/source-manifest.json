@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "source_snapshot_commit": "76f4801be10463e0138399ba21a413a2ca739ac9",
+  "selection_date": "2026-12-04",
+  "timezone": "Asia/Shanghai",
+  "source_history_imported": false,
+  "complete_source_review_claimed": false,
+  "selected_files": [
+    {
+      "source_path": "scripts/solve_q1.py",
+      "source_sha256": "4ba912aa9f848481d60521c3427fbca25736995e909f102de779cada8ac730ee",
+      "public_path": "scripts/solve_q1.py",
+      "transformation": "byte-identical export"
+    },
+    {
+      "source_path": "scripts/verify_q1.py",
+      "source_sha256": "c771ee60a502705842c9bab5faedeb41790c6eb337fa8d6e923fe37b03c6a829",
+      "public_path": "scripts/verify_q1.py",
+      "transformation": "byte-identical export"
+    },
+    {
+      "source_path": "scripts/check_q1_rejections.py",
+      "source_sha256": "5212483550f9ad4a4b821f9d7495d5f39f6b103b228f0a0fe8d0aae9c1c5c11a",
+      "public_path": "scripts/check_q1_rejections.py",
+      "transformation": "byte-identical export"
+    },
+    {
+      "source_path": "scripts/check_binary_fiber_degree.py",
+      "source_sha256": "928f895efd90c1b66c4cd96ead9e03576cf79c43696448124231d84fd33ae3cf",
+      "public_path": "scripts/check_binary_fiber_degree.py",
+      "transformation": "byte-identical export"
+    },
+    {
+      "source_path": "scripts/check_binary_geometric_obstruction.py",
+      "source_sha256": "9510d439f62ba6986e4aad9a1b550b9aa5551bbe42d01b7df3a54ad18513a663",
+      "public_path": "scripts/check_binary_geometric_obstruction.py",
+      "transformation": "byte-identical export"
+    },
+    {
+      "source_path": "research/q1/certificate.json",
+      "source_sha256": "1a791d33854be3eadcb630c939e3b78a3da862b20de53aae26cbe54355b388e2",
+      "public_path": "research/q1/certificate.json",
+      "transformation": "byte-identical export"
+    },
+    {
+      "source_path": "research/q1/result.zh-CN.md",
+      "source_sha256": "e954240175c520e45520756d7c2ef42bfa2203fe69d431ff38518beb47c76039",
+      "public_path": "research/q1/result.zh-CN.md",
+      "transformation": "reader-facing edit; mathematical scope retained"
+    },
+    {
+      "source_path": "research/q1/independent-review.zh-CN.md",
+      "source_sha256": "ef28a0fb569e1195f7af70d9ac27556023b0a3be0d433033fc70c8f4990e4841",
+      "public_path": "research/q1/independent-review.zh-CN.md",
+      "transformation": "reader-facing edit; mathematical scope retained"
+    },
+    {
+      "source_path": "research/q2/degree-tradeoff.zh-CN.md",
+      "source_sha256": "2b122747cd78ef920c3473b0108f3516d0700db619e1edf7f5dbe9f9e140c2f2",
+      "public_path": "research/q2/degree-tradeoff.zh-CN.md",
+      "transformation": "reader-facing edit; mathematical scope retained"
+    },
+    {
+      "source_path": "research/q2/geometric-obstruction.zh-CN.md",
+      "source_sha256": "e1738e3c88dd2d8b4fa40f728ca3a496337037abcea297ffa18ffcf3ec180bcf",
+      "public_path": "research/q2/geometric-obstruction.zh-CN.md",
+      "transformation": "reader-facing clarification of formal-variable scope; mathematical statement retained"
+    },
+    {
+      "source_path": "research/q2/review.zh-CN.md",
+      "source_sha256": "a67e8dbfdc181f2a502962db2ec174dcf3db741f1486fcd5d74077562000b331",
+      "public_path": "research/q2/review.zh-CN.md",
+      "transformation": "reader-facing edit; mathematical scope retained"
+    },
+    {
+      "source_path": "research/first-question.zh-CN.md",
+      "source_sha256": "23f01a03b90365a4a067577a8e90fa3af2fe5e49c5e2487a3a35686dc373307e",
+      "public_path": "research/first-question.zh-CN.md",
+      "transformation": "selected scope rewritten for this distribution"
+    },
+    {
+      "source_path": "research/sources.json",
+      "source_sha256": "c8a570b1300e0b6e1b242d569c566a89ff1f5da76b9a53700933022984aee193",
+      "public_path": "docs/REFERENCES.md",
+      "transformation": "selected scope rewritten for this distribution"
+    }
+  ],
+  "new_public_material": "Public policy, status, reproduction and rights documentation, publication guards, release validation, and workflow were authored for this distribution.",
+  "unselected_material": "Earlier surveys and ongoing extensions are outside this selection and remain pending review."
+}
