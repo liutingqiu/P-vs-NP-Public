@@ -1,0 +1,1046 @@
+{
+  "schema": "affine-hull-lift-finite-exact/v1",
+  "status": "passed",
+  "script_sha256": "e5dee35d5d67a820495a33d755152f0490c2be90e78c88447ada9193a70135a2",
+  "reproduction_command": "python3 -B scripts/check_affine_hull_lift.py",
+  "started_at_Asia_Shanghai": "2026-12-07T16:15:01+08:00",
+  "scope": {
+    "finite_only": true,
+    "unbounded_proof_claimed": false,
+    "canonical_formulas": "r=1; n=0,1,2; every subset of all non-tautological clauses including the empty clause",
+    "other_formulas": "Seven explicitly listed r=2 examples, including a width-three clause",
+    "restrictions": "r=1..4; every single-block restriction fixing <=r-1 coordinates, with both values on every fixed set",
+    "multiblock_restrictions_exhaustively_tested": false,
+    "source_downloads": false,
+    "old_project_scripts_imported": false
+  },
+  "conventions": {
+    "affine_rank": "Exact GF(2) elimination of point XOR basepoint; null means EMPTY, 0 means a nonempty singleton",
+    "clause_counts": "Raw distribution, preserving empty clauses; no deduplication or subsumption",
+    "size_formulas": "N=(2r+1)n; M=binom(2r+1,r+1); C=sum_c M^width(c)<=m*M^3; width<=3(r+1)",
+    "mask_bits": "Source and lifted variable ID j uses bit j-1; restriction positions are zero-based"
+  },
+  "formula_checks": {
+    "canonical_r1": [
+      {
+        "n": 0,
+        "clause_universe_including_empty": [
+          []
+        ],
+        "canonical_CNF_count": 2,
+        "SAT_count": 1,
+        "CNFs_containing_empty_clause": 1,
+        "CNF_count_by_source_clause_count": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "affine_rank_histogram": {
+          "0": 1,
+          "EMPTY": 1
+        },
+        "truth_table_comparisons": 2,
+        "original_assignments": 2,
+        "center_unit_certificates": 1,
+        "center_unit_point_checks": 1,
+        "max_lifted_clauses": 1,
+        "max_lifted_width": 0,
+        "all_case_records_sha256": "e3cf437d4953c24029e95a118b31747992bdd6bd8028066040c7bdc1829eef88"
+      },
+      {
+        "n": 1,
+        "clause_universe_including_empty": [
+          [],
+          [
+            -1
+          ],
+          [
+            1
+          ]
+        ],
+        "canonical_CNF_count": 8,
+        "SAT_count": 3,
+        "CNFs_containing_empty_clause": 4,
+        "CNF_count_by_source_clause_count": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        "affine_rank_histogram": {
+          "3": 3,
+          "EMPTY": 5
+        },
+        "truth_table_comparisons": 64,
+        "original_assignments": 16,
+        "center_unit_certificates": 4,
+        "center_unit_point_checks": 16,
+        "max_lifted_clauses": 7,
+        "max_lifted_width": 2,
+        "all_case_records_sha256": "725ce6bfd7b6660490b1671c1a37a46e730c72e08f55d6893b2a2cba8adba006"
+      },
+      {
+        "n": 2,
+        "clause_universe_including_empty": [
+          [],
+          [
+            -2
+          ],
+          [
+            -1
+          ],
+          [
+            -1,
+            -2
+          ],
+          [
+            -1,
+            2
+          ],
+          [
+            1
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "canonical_CNF_count": 512,
+        "SAT_count": 95,
+        "CNFs_containing_empty_clause": 256,
+        "CNF_count_by_source_clause_count": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            9
+          ],
+          [
+            2,
+            36
+          ],
+          [
+            3,
+            84
+          ],
+          [
+            4,
+            126
+          ],
+          [
+            5,
+            126
+          ],
+          [
+            6,
+            84
+          ],
+          [
+            7,
+            36
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            9,
+            1
+          ]
+        ],
+        "affine_rank_histogram": {
+          "6": 95,
+          "EMPTY": 417
+        },
+        "truth_table_comparisons": 32768,
+        "original_assignments": 2048,
+        "center_unit_certificates": 128,
+        "center_unit_point_checks": 896,
+        "max_lifted_clauses": 49,
+        "max_lifted_width": 4,
+        "all_case_records_sha256": "ddb91bb768f6ec1b1e52dfd27b5d746a585b765845ebd34667e0dd3792f2086e"
+      }
+    ],
+    "r2_examples": [
+      {
+        "name": "positive_unit",
+        "source_CNF": [
+          [
+            1
+          ]
+        ],
+        "n": 1,
+        "r": 2,
+        "original_clauses": 1,
+        "lifted_variables": 5,
+        "lifted_clauses": 10,
+        "lifted_width_histogram": [
+          [
+            3,
+            10
+          ]
+        ],
+        "literal_occurrences": 30,
+        "source_models": 1,
+        "lifted_models": 16,
+        "affine_rank": 5,
+        "truth_table_comparisons": 32,
+        "original_assignments": 2,
+        "center_unit_certificates": 1,
+        "center_unit_point_checks": 6,
+        "lifted_CNF_sha256": "3954f615002a141ac7a62f6e3fbf9542416a5d53a4a4bf013367ed437f88f4f2",
+        "truth_table_sha256": "7adbcea533cd99fc88a174a27b4179144dcb24ff8009aabb5ba4041b5129b8d7"
+      },
+      {
+        "name": "negative_unit",
+        "source_CNF": [
+          [
+            -1
+          ]
+        ],
+        "n": 1,
+        "r": 2,
+        "original_clauses": 1,
+        "lifted_variables": 5,
+        "lifted_clauses": 10,
+        "lifted_width_histogram": [
+          [
+            3,
+            10
+          ]
+        ],
+        "literal_occurrences": 30,
+        "source_models": 1,
+        "lifted_models": 16,
+        "affine_rank": 5,
+        "truth_table_comparisons": 32,
+        "original_assignments": 2,
+        "center_unit_certificates": 1,
+        "center_unit_point_checks": 6,
+        "lifted_CNF_sha256": "df80a69cba911c17520a84c9997d49ee184a5a8f83059c6e641d4ad926730627",
+        "truth_table_sha256": "05924659f7bef02a7edd03f7615908efede54a8303fadc0b2fc5fec56bb5937b"
+      },
+      {
+        "name": "contradictory_units",
+        "source_CNF": [
+          [
+            1
+          ],
+          [
+            -1
+          ]
+        ],
+        "n": 1,
+        "r": 2,
+        "original_clauses": 2,
+        "lifted_variables": 5,
+        "lifted_clauses": 20,
+        "lifted_width_histogram": [
+          [
+            3,
+            20
+          ]
+        ],
+        "literal_occurrences": 60,
+        "source_models": 0,
+        "lifted_models": 0,
+        "affine_rank": null,
+        "truth_table_comparisons": 32,
+        "original_assignments": 2,
+        "center_unit_certificates": 0,
+        "center_unit_point_checks": 0,
+        "lifted_CNF_sha256": "2de30ab77ab9a155d4ba126e89b09623a9f117c92146c70e25aea294a19482de",
+        "truth_table_sha256": "66687aadf862bd776c8fc18b8e9f8e20089714856ee233b3902a591d0d5f2925"
+      },
+      {
+        "name": "mixed_binary",
+        "source_CNF": [
+          [
+            1,
+            -2
+          ]
+        ],
+        "n": 2,
+        "r": 2,
+        "original_clauses": 1,
+        "lifted_variables": 10,
+        "lifted_clauses": 100,
+        "lifted_width_histogram": [
+          [
+            6,
+            100
+          ]
+        ],
+        "literal_occurrences": 600,
+        "source_models": 3,
+        "lifted_models": 768,
+        "affine_rank": 10,
+        "truth_table_comparisons": 1024,
+        "original_assignments": 4,
+        "center_unit_certificates": 3,
+        "center_unit_point_checks": 33,
+        "lifted_CNF_sha256": "b9a9d7b57e608e09e879fb5c7f6b241ec36ab4e3871658b027e7697ec9ec7168",
+        "truth_table_sha256": "274269d1b873abbf1f8465cad2f01e7729c417c509de873aea0bfa950c4d2e8d"
+      },
+      {
+        "name": "three_binary_SAT",
+        "source_CNF": [
+          [
+            1,
+            2
+          ],
+          [
+            -1,
+            2
+          ],
+          [
+            1,
+            -2
+          ]
+        ],
+        "n": 2,
+        "r": 2,
+        "original_clauses": 3,
+        "lifted_variables": 10,
+        "lifted_clauses": 300,
+        "lifted_width_histogram": [
+          [
+            6,
+            300
+          ]
+        ],
+        "literal_occurrences": 1800,
+        "source_models": 1,
+        "lifted_models": 256,
+        "affine_rank": 10,
+        "truth_table_comparisons": 1024,
+        "original_assignments": 4,
+        "center_unit_certificates": 1,
+        "center_unit_point_checks": 11,
+        "lifted_CNF_sha256": "25e4d7e70a8134635e7c8705109362e66799c2a45b6498d99c9e02b204f08c27",
+        "truth_table_sha256": "48dc27c74855b1e516e4550b20498c98f1173fbd46f945cad6e4b88c0871eec2"
+      },
+      {
+        "name": "four_binary_UNSAT",
+        "source_CNF": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            -1,
+            2
+          ],
+          [
+            -1,
+            -2
+          ]
+        ],
+        "n": 2,
+        "r": 2,
+        "original_clauses": 4,
+        "lifted_variables": 10,
+        "lifted_clauses": 400,
+        "lifted_width_histogram": [
+          [
+            6,
+            400
+          ]
+        ],
+        "literal_occurrences": 2400,
+        "source_models": 0,
+        "lifted_models": 0,
+        "affine_rank": null,
+        "truth_table_comparisons": 1024,
+        "original_assignments": 4,
+        "center_unit_certificates": 0,
+        "center_unit_point_checks": 0,
+        "lifted_CNF_sha256": "9263542d7208cbfdd613f0e210ffdd26d069c79c35a04e9bbaeb8eae0e0ef060",
+        "truth_table_sha256": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+      },
+      {
+        "name": "signed_ternary",
+        "source_CNF": [
+          [
+            1,
+            -2,
+            3
+          ]
+        ],
+        "n": 3,
+        "r": 2,
+        "original_clauses": 1,
+        "lifted_variables": 15,
+        "lifted_clauses": 1000,
+        "lifted_width_histogram": [
+          [
+            9,
+            1000
+          ]
+        ],
+        "literal_occurrences": 9000,
+        "source_models": 7,
+        "lifted_models": 28672,
+        "affine_rank": 15,
+        "truth_table_comparisons": 32768,
+        "original_assignments": 8,
+        "center_unit_certificates": 7,
+        "center_unit_point_checks": 112,
+        "lifted_CNF_sha256": "c7c96a72f1f68a86f86a5d3a5a68d6d2773a5655ed9b0bc7d62e394c9cb2d82a",
+        "truth_table_sha256": "5faf9d2c96e56bbae7439847ff1430853498c1ded46a786aac39ddb59d3fe02f"
+      }
+    ],
+    "canonical_convention": "Syntactic subsets of every non-tautological duplicate-free clause of width <=3, including []; empty conjunction included; explicitly declared unused variables retained",
+    "canonical_CNF_count": 522,
+    "truth_table_comparisons": 68770,
+    "r2_truth_table_comparisons": 35936
+  },
+  "restriction_checks": {
+    "r_cases": [
+      {
+        "r": 1,
+        "block_size": 3,
+        "clauses_per_signed_majority": 3,
+        "signed_block_truth_table_comparisons": 16,
+        "restriction_count": 1,
+        "two_fiber_rank_checks": 2,
+        "restricted_assignments_enumerated": 8,
+        "center_unit_point_checks": 8,
+        "by_fixed_count": [
+          {
+            "fixed_coordinates": 0,
+            "restrictions": 1,
+            "free_dimension_each_fiber": 3,
+            "fiber_model_count_min_max": [
+              [
+                4,
+                4
+              ],
+              [
+                4,
+                4
+              ]
+            ]
+          }
+        ],
+        "maximal_allowed_restriction_certificates": [
+          {
+            "fiber_bit": 0,
+            "fixed_positions_zero_based": [],
+            "fixed_value_mask": 0,
+            "free_positions_zero_based": [
+              0,
+              1,
+              2
+            ],
+            "center_and_single_free_bit_flip_masks": [
+              0,
+              1,
+              2,
+              4
+            ],
+            "fiber_model_count": 4,
+            "affine_rank": 3
+          },
+          {
+            "fiber_bit": 1,
+            "fixed_positions_zero_based": [],
+            "fixed_value_mask": 0,
+            "free_positions_zero_based": [
+              0,
+              1,
+              2
+            ],
+            "center_and_single_free_bit_flip_masks": [
+              7,
+              6,
+              5,
+              3
+            ],
+            "fiber_model_count": 4,
+            "affine_rank": 3
+          }
+        ],
+        "all_restriction_records_sha256": "2741d79886c4523f9841613f20148836b8bfd3c7912c1eea4d7c609b7384d3b7",
+        "sharp_boundary": [
+          {
+            "source_unit_literal": -1,
+            "fixed_coordinates": 1,
+            "fixed_value_mask": 1,
+            "free_positions_zero_based": [
+              1,
+              2
+            ],
+            "satisfying_assignment_masks": [
+              1
+            ],
+            "remaining_affine_rank": 0,
+            "remaining_dimension": 2,
+            "every_free_unit_flip_fails": true
+          },
+          {
+            "source_unit_literal": 1,
+            "fixed_coordinates": 1,
+            "fixed_value_mask": 0,
+            "free_positions_zero_based": [
+              1,
+              2
+            ],
+            "satisfying_assignment_masks": [
+              6
+            ],
+            "remaining_affine_rank": 0,
+            "remaining_dimension": 2,
+            "every_free_unit_flip_fails": true
+          }
+        ]
+      },
+      {
+        "r": 2,
+        "block_size": 5,
+        "clauses_per_signed_majority": 10,
+        "signed_block_truth_table_comparisons": 64,
+        "restriction_count": 11,
+        "two_fiber_rank_checks": 22,
+        "restricted_assignments_enumerated": 192,
+        "center_unit_point_checks": 112,
+        "by_fixed_count": [
+          {
+            "fixed_coordinates": 0,
+            "restrictions": 1,
+            "free_dimension_each_fiber": 5,
+            "fiber_model_count_min_max": [
+              [
+                16,
+                16
+              ],
+              [
+                16,
+                16
+              ]
+            ]
+          },
+          {
+            "fixed_coordinates": 1,
+            "restrictions": 10,
+            "free_dimension_each_fiber": 4,
+            "fiber_model_count_min_max": [
+              [
+                5,
+                11
+              ],
+              [
+                5,
+                11
+              ]
+            ]
+          }
+        ],
+        "maximal_allowed_restriction_certificates": [
+          {
+            "fiber_bit": 1,
+            "fixed_positions_zero_based": [
+              0
+            ],
+            "fixed_value_mask": 0,
+            "free_positions_zero_based": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "center_and_single_free_bit_flip_masks": [
+              30,
+              28,
+              26,
+              22,
+              14
+            ],
+            "fiber_model_count": 5,
+            "affine_rank": 4
+          },
+          {
+            "fiber_bit": 0,
+            "fixed_positions_zero_based": [
+              0
+            ],
+            "fixed_value_mask": 1,
+            "free_positions_zero_based": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "center_and_single_free_bit_flip_masks": [
+              1,
+              3,
+              5,
+              9,
+              17
+            ],
+            "fiber_model_count": 5,
+            "affine_rank": 4
+          }
+        ],
+        "all_restriction_records_sha256": "ab0035a84be9cf334745b7a556972a5ebae21110fe16bc8419bbd6aabc8ca44b",
+        "sharp_boundary": [
+          {
+            "source_unit_literal": -1,
+            "fixed_coordinates": 2,
+            "fixed_value_mask": 3,
+            "free_positions_zero_based": [
+              2,
+              3,
+              4
+            ],
+            "satisfying_assignment_masks": [
+              3
+            ],
+            "remaining_affine_rank": 0,
+            "remaining_dimension": 3,
+            "every_free_unit_flip_fails": true
+          },
+          {
+            "source_unit_literal": 1,
+            "fixed_coordinates": 2,
+            "fixed_value_mask": 0,
+            "free_positions_zero_based": [
+              2,
+              3,
+              4
+            ],
+            "satisfying_assignment_masks": [
+              28
+            ],
+            "remaining_affine_rank": 0,
+            "remaining_dimension": 3,
+            "every_free_unit_flip_fails": true
+          }
+        ]
+      },
+      {
+        "r": 3,
+        "block_size": 7,
+        "clauses_per_signed_majority": 35,
+        "signed_block_truth_table_comparisons": 256,
+        "restriction_count": 99,
+        "two_fiber_rank_checks": 198,
+        "restricted_assignments_enumerated": 3712,
+        "center_unit_point_checks": 1220,
+        "by_fixed_count": [
+          {
+            "fixed_coordinates": 0,
+            "restrictions": 1,
+            "free_dimension_each_fiber": 7,
+            "fiber_model_count_min_max": [
+              [
+                64,
+                64
+              ],
+              [
+                64,
+                64
+              ]
+            ]
+          },
+          {
+            "fixed_coordinates": 1,
+            "restrictions": 14,
+            "free_dimension_each_fiber": 6,
+            "fiber_model_count_min_max": [
+              [
+                22,
+                42
+              ],
+              [
+                22,
+                42
+              ]
+            ]
+          },
+          {
+            "fixed_coordinates": 2,
+            "restrictions": 84,
+            "free_dimension_each_fiber": 5,
+            "fiber_model_count_min_max": [
+              [
+                6,
+                26
+              ],
+              [
+                6,
+                26
+              ]
+            ]
+          }
+        ],
+        "maximal_allowed_restriction_certificates": [
+          {
+            "fiber_bit": 1,
+            "fixed_positions_zero_based": [
+              0,
+              1
+            ],
+            "fixed_value_mask": 0,
+            "free_positions_zero_based": [
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "center_and_single_free_bit_flip_masks": [
+              124,
+              120,
+              116,
+              108,
+              92,
+              60
+            ],
+            "fiber_model_count": 6,
+            "affine_rank": 5
+          },
+          {
+            "fiber_bit": 0,
+            "fixed_positions_zero_based": [
+              0,
+              1
+            ],
+            "fixed_value_mask": 3,
+            "free_positions_zero_based": [
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "center_and_single_free_bit_flip_masks": [
+              3,
+              7,
+              11,
+              19,
+              35,
+              67
+            ],
+            "fiber_model_count": 6,
+            "affine_rank": 5
+          }
+        ],
+        "all_restriction_records_sha256": "d2328f0b529e6c2b7e00a51c41752f9e6acf540bf0afe2e596f7462ccea0c4fa",
+        "sharp_boundary": [
+          {
+            "source_unit_literal": -1,
+            "fixed_coordinates": 3,
+            "fixed_value_mask": 7,
+            "free_positions_zero_based": [
+              3,
+              4,
+              5,
+              6
+            ],
+            "satisfying_assignment_masks": [
+              7
+            ],
+            "remaining_affine_rank": 0,
+            "remaining_dimension": 4,
+            "every_free_unit_flip_fails": true
+          },
+          {
+            "source_unit_literal": 1,
+            "fixed_coordinates": 3,
+            "fixed_value_mask": 0,
+            "free_positions_zero_based": [
+              3,
+              4,
+              5,
+              6
+            ],
+            "satisfying_assignment_masks": [
+              120
+            ],
+            "remaining_affine_rank": 0,
+            "remaining_dimension": 4,
+            "every_free_unit_flip_fails": true
+          }
+        ]
+      },
+      {
+        "r": 4,
+        "block_size": 9,
+        "clauses_per_signed_majority": 126,
+        "signed_block_truth_table_comparisons": 1024,
+        "restriction_count": 835,
+        "two_fiber_rank_checks": 1670,
+        "restricted_assignments_enumerated": 66560,
+        "center_unit_point_checks": 12056,
+        "by_fixed_count": [
+          {
+            "fixed_coordinates": 0,
+            "restrictions": 1,
+            "free_dimension_each_fiber": 9,
+            "fiber_model_count_min_max": [
+              [
+                256,
+                256
+              ],
+              [
+                256,
+                256
+              ]
+            ]
+          },
+          {
+            "fixed_coordinates": 1,
+            "restrictions": 18,
+            "free_dimension_each_fiber": 8,
+            "fiber_model_count_min_max": [
+              [
+                93,
+                163
+              ],
+              [
+                93,
+                163
+              ]
+            ]
+          },
+          {
+            "fixed_coordinates": 2,
+            "restrictions": 144,
+            "free_dimension_each_fiber": 7,
+            "fiber_model_count_min_max": [
+              [
+                29,
+                99
+              ],
+              [
+                29,
+                99
+              ]
+            ]
+          },
+          {
+            "fixed_coordinates": 3,
+            "restrictions": 672,
+            "free_dimension_each_fiber": 6,
+            "fiber_model_count_min_max": [
+              [
+                7,
+                57
+              ],
+              [
+                7,
+                57
+              ]
+            ]
+          }
+        ],
+        "maximal_allowed_restriction_certificates": [
+          {
+            "fiber_bit": 1,
+            "fixed_positions_zero_based": [
+              0,
+              1,
+              2
+            ],
+            "fixed_value_mask": 0,
+            "free_positions_zero_based": [
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "center_and_single_free_bit_flip_masks": [
+              504,
+              496,
+              488,
+              472,
+              440,
+              376,
+              248
+            ],
+            "fiber_model_count": 7,
+            "affine_rank": 6
+          },
+          {
+            "fiber_bit": 0,
+            "fixed_positions_zero_based": [
+              0,
+              1,
+              2
+            ],
+            "fixed_value_mask": 7,
+            "free_positions_zero_based": [
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "center_and_single_free_bit_flip_masks": [
+              7,
+              15,
+              23,
+              39,
+              71,
+              135,
+              263
+            ],
+            "fiber_model_count": 7,
+            "affine_rank": 6
+          }
+        ],
+        "all_restriction_records_sha256": "c44898e65a7853f15f00c6bba854b2a9db5c5bbd8b33680daba7adc0a64e8ae4",
+        "sharp_boundary": [
+          {
+            "source_unit_literal": -1,
+            "fixed_coordinates": 4,
+            "fixed_value_mask": 15,
+            "free_positions_zero_based": [
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "satisfying_assignment_masks": [
+              15
+            ],
+            "remaining_affine_rank": 0,
+            "remaining_dimension": 5,
+            "every_free_unit_flip_fails": true
+          },
+          {
+            "source_unit_literal": 1,
+            "fixed_coordinates": 4,
+            "fixed_value_mask": 0,
+            "free_positions_zero_based": [
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "satisfying_assignment_masks": [
+              496
+            ],
+            "remaining_affine_rank": 0,
+            "remaining_dimension": 5,
+            "every_free_unit_flip_fails": true
+          }
+        ]
+      }
+    ],
+    "restriction_count": 946,
+    "two_fiber_rank_checks": 1892,
+    "restricted_assignments_enumerated": 70472,
+    "center_unit_point_checks": 13396,
+    "rank_ambient_space": "All unassigned coordinates; fixed coordinates contribute zero to differences",
+    "certificate_rule": "Keep all fixed values; fill every free coordinate with the desired fiber bit, then flip each free coordinate individually"
+  },
+  "negative_controls": [
+    {
+      "mutation": "negative literal replaced by positive majority",
+      "detected": true,
+      "r": 1,
+      "source_CNF": [
+        [
+          -1
+        ]
+      ],
+      "assignment_mask": 0,
+      "expected": true,
+      "mutant": false
+    },
+    {
+      "mutation": "drop first distributive clause",
+      "detected": true,
+      "r": 1,
+      "source_CNF": [
+        [
+          1,
+          2
+        ]
+      ],
+      "dropped_clause": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "assignment_mask": 36,
+      "expected": false,
+      "mutant": true
+    },
+    {
+      "mutation": "claim full-span guarantee through r fixed coordinates",
+      "detected": true,
+      "r": 1,
+      "source_CNF": [
+        [
+          1
+        ]
+      ],
+      "fixed_coordinate_0_value": 0,
+      "models": [
+        6
+      ],
+      "actual_rank": 0,
+      "incorrect_claimed_rank": 2
+    },
+    {
+      "mutation": "treat empty affine hull as rank-zero singleton",
+      "detected": true,
+      "ambient_dimension": 0,
+      "empty_rank": null,
+      "singleton_zero_vector_rank": 0,
+      "consequence_of_mutant": "Would mistake EMPTY for FULL in dimension zero"
+    },
+    {
+      "mutation": "drop empty source clause",
+      "detected": true,
+      "r": 1,
+      "source_CNF": [
+        []
+      ],
+      "assignment_mask": 0,
+      "expected": false,
+      "mutant": true
+    }
+  ],
+  "unexpected_errors": [],
+  "elapsed_seconds": 0.856404
+}

@@ -2,6 +2,30 @@
 
 Dates use Asia/Shanghai. This file is the entry point for public maintenance.
 
+## 2026-12-07 — Affine structure and conditional SAT search
+
+- Added a self-contained majority-block reduction: width-six CNF SAT remains
+  NP-hard with an EMPTY-or-full-affine-hull promise. Larger blocks preserve
+  full hull under bounded coordinate restrictions, with the sharp threshold
+  separated from the threshold for SAT equivalence alone.
+- Added the conditional fresh affine-candidate list search theorem, its exact
+  uniform generator hypothesis, polynomial cost account, and failure examples.
+  No general polynomial list generator has been implemented.
+- Included both standalone finite checkers and regenerated their reports in
+  the public package. The search report's deliberate invalid-assumption
+  rejection and exponential test oracle are explicitly distinguished from
+  correct runs under the theorem's hypothesis.
+- Two independent automated mathematical reviews checked the fixed source
+  proofs. Public code reading, finite reproduction, and packaging checks are
+  separate evidence; no external peer review or formal replay is claimed.
+- Added original-source references and removed internal workflow details from
+  the selected proof notes. No source PDFs or source history are included.
+
+Selection fingerprints, transformations, and actual checks are recorded in
+`provenance/source-manifest.json` and `provenance/validation.json`. These
+selected additions do not imply that all other research has been reviewed.
+The general P versus NP question remains unresolved by this project.
+
 ## 2026-12-04 — Initial selected release
 
 - Established an independent public distribution for GitHub owner `liutingqiu`.

@@ -15,7 +15,7 @@ from check_publication import approved_paths
 
 
 ROOT = Path(__file__).resolve().parents[1]
-SOURCE_IDS = {"S30P", "S33", "S34", "S35", "S36"}
+SOURCE_IDS = {"S30P", "S33", "S34", "S35", "S36", "S48", "S49"}
 
 
 def main() -> int:

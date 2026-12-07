@@ -1,5 +1,41 @@
 # Publication log
 
+## 2026-12-07 — Affine hulls and fresh-candidate search
+
+Selected the two self-contained affine-structure notes, their standalone
+checkers, and regenerated reports from fixed source snapshot
+`8d7257c7a70a65d51b1d6de5b3a2783c63fff149`. Per-file source hashes and
+transformations extend [source-manifest.json](source-manifest.json); the initial
+Q1/Q2 selection keeps its original snapshot. Source history is not imported.
+
+The majority reduction preserves SAT and produces full affine hull whenever
+nonempty. The conditional search assumes fresh lists on every current circuit;
+its generator is not implemented. Reader-facing notes distinguish these
+statements from unrestricted complexity results and attribute the underlying
+substitution and search methods. Third-party PDFs, internal logs, and the larger
+query-compression discussion are excluded from this selection.
+
+Two independent automated mathematical reviews of the fixed source notes
+confirmed the selected reasoning and supplied the threshold, explicit-hull
+encoding, counterexample-scope, and UNSAT round-cap clarifications recorded in
+[the public review](../research/candidate-screening/review.zh-CN.md).
+The public maintainer separately read both checkers and reproduced their finite
+reports. The search report is byte-identical to the selected report; the
+majority report has refreshed timing fields. No implementation change is made
+to either imported checker.
+
+The release validator now also runs both affine audits. Its actual command
+outcomes and fingerprints are stored in [validation.json](validation.json).
+The majority audit includes 68,770 point comparisons; the list audit includes
+567 calls, one of which deliberately violates the good-candidate hypothesis.
+No finite test proves the all-parameter statements or supplies the missing
+general generator. No external peer review, formal proof replay, originality
+claim, or P versus NP solution is asserted.
+
+The publication commit is determined by Git history for this entry. Final
+remote verification, workflow results, and the incomplete source-review backlog
+remain local; publication is not a claim of a complete source review.
+
 ## 2026-12-04 — Initial selected release
 
 The initial selection uses immutable source snapshot

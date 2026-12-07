@@ -3,8 +3,8 @@
 [中文说明](README.zh-CN.md) · [Results and limitations](docs/STATUS.md) ·
 [Reproduce the checks](docs/REPRODUCING.md) · [References](docs/REFERENCES.md)
 
-This repository publishes two small, explicitly defined questions about
-information retrieval and polynomial decoding. **It does not resolve P versus
+This repository publishes selected questions about information retrieval,
+polynomial decoding, and affine structure in SAT. **It does not resolve P versus
 NP, prove a general circuit lower bound, or supply an improved SAT algorithm.**
 Both possible answers to the general P versus NP question remain open within
 this project.
@@ -16,11 +16,16 @@ this project.
 | Q1: fixed integer fitting matrices with separately encoded rows | All 530 normalized candidates checked; optimal costs are 70 and 252 bits for k = 4 and 5 | Exact certificate, verifier independent of the generator, seven rejection checks, and an elementary all-k ≥ 4 proof for the specified cost |
 | Q2: rational polynomial decoding after binary linear advice | Exact minimum degree on each nonempty advice fiber; r(d + 1) ≥ L | Written character proof and rational evaluation checks |
 | Q2: middle-layer address weights | Average normalized weighted degree ≥ max(0, 1 − 2r/L) | Written projection proof, exhaustive length-six row-space checks, and selected fiber evaluations |
+| Majority-block SAT reduction | Width-six CNF SAT remains NP-hard under the EMPTY-or-full-affine-hull promise; larger blocks preserve full hull under bounded coordinate restrictions | Self-contained reduction, written proof, and exact finite checks |
+| Fresh affine-candidate lists | A uniform polynomial-time generator with the specified good-candidate guarantee would yield polynomial-time SAT search | Conditional proof, explicit failure examples, and finite checks using an exponential test oracle; no general generator is implemented |
 
 Start with the [Q1 definition](research/first-question.zh-CN.md),
 [Q1 result](research/q1/result.zh-CN.md),
 [Q2 degree formula](research/q2/degree-tradeoff.zh-CN.md), and
 [Q2 projection bound](research/q2/geometric-obstruction.zh-CN.md).
+The [majority-block reduction](research/candidate-screening/affine-hull-lift.zh-CN.md)
+and [conditional candidate-list search](research/candidate-screening/candidate-hull-search.zh-CN.md)
+explain what affine hulls do and do not provide for general SAT.
 Detailed proof notes are currently in Chinese.
 
 ```bash
@@ -29,11 +34,12 @@ python3 -B scripts/validate_release.py
 
 Python 3.11 or newer, its standard library, and system IANA timezone data are sufficient. The command
 regenerates and compares the Q1 certificate, verifies it, runs the malformed
-certificate checks and both Q2 audits, and checks the public package. It writes
+certificate checks, both Q2 audits, both affine-structure audits, and checks the public package. It writes
 fresh evidence reports; it does not execute any downloaded research code.
 
 The mathematical proofs and the small computations have different scopes.
-The Q2 scripts share evaluation helpers. There is no Lean formalization in
+The Q2 scripts share evaluation helpers. The affine-search test oracle scans
+truth tables and is not a polynomial-time candidate generator. There is no Lean formalization in
 this release, and project-internal automated review is not external peer review.
 Classical spectral, character, and projection methods are attributed in the
 [references](docs/REFERENCES.md); no priority or originality claim is made.

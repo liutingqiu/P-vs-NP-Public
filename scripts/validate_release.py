@@ -28,7 +28,9 @@ def main() -> int:
               "python_version": platform.python_version(), "arithmetic": "exact integers, rational Fractions, and finite fields",
               "steps": [], "source_sha256": {}, "formal_proof_replay": False,
               "general_P_vs_NP_proof": False, "finite_checks_are_all_parameter_proofs": False,
-              "q2_evaluation_helpers_shared": True}
+              "q2_evaluation_helpers_shared": True,
+              "candidate_list_generator_implemented": False,
+              "candidate_search_test_oracle_is_exponential": True}
     REPORT_PATH.write_text(json.dumps(report, indent=2) + "\n")
     commands = [
         ["scripts/solve_q1.py", "--output", ".artifacts/regenerated-q1.json"],
@@ -36,6 +38,8 @@ def main() -> int:
         ["scripts/check_q1_rejections.py"],
         ["scripts/check_binary_fiber_degree.py"],
         ["scripts/check_binary_geometric_obstruction.py"],
+        ["scripts/check_affine_hull_lift.py"],
+        ["scripts/check_candidate_hull_search.py"],
         ["-m", "unittest", "discover", "-s", "tests", "-v"],
         ["scripts/check_workspace.py"],
         ["scripts/check_publication.py"],
@@ -60,7 +64,7 @@ def main() -> int:
             relative = path.relative_to(ROOT)
             if any(part.startswith(".") for part in relative.parts) or not path.is_file():
                 continue
-            if path.suffix in {".py", ".md"} or relative.as_posix() == "research/q1/certificate.json":
+            if path.suffix in {".py", ".md"} or (relative.parts[0] == "research" and path.suffix == ".json"):
                 report["source_sha256"][relative.as_posix()] = hashlib.sha256(path.read_bytes()).hexdigest()
         report["status"] = "passed"
     except (OSError, RuntimeError) as error:

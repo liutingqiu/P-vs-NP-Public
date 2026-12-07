@@ -1,6 +1,7 @@
 # Verification status and limitations
 
 Initial selected snapshot: 2026-12-04, Asia/Shanghai.
+Affine-structure selection added: 2026-12-07, Asia/Shanghai.
 **This project has not resolved the general P versus NP question.**
 
 ## Q1: exact integer coding problem
@@ -51,9 +52,47 @@ cases, and 444 selected rational-evaluation checks. The geometry audit reuses
 evaluation helpers from the degree audit. These are not two fully independent
 implementations, nor do finite checks prove the all-length statements.
 
+## Affine structure in SAT
+
+An explicit majority-block substitution reduces general 3-CNF SAT to
+width-at-most-six CNF whose solution set is either EMPTY or has full affine
+hull over GF(2). For a block of 2r+1 bits, any simultaneous restriction fixing
+at most r−1 coordinates per block preserves SAT equivalence and the full-hull
+property of nonempty solution sets. This full-hull threshold is sharp; SAT
+equivalence alone still holds through r fixed coordinates per block. Taking
+r = ceil(log2(n+1)) keeps the construction uniformly polynomial while allowing
+a growing number of restrictions, with logarithmic rather than fixed width.
+
+The finite majority audit covers 522 canonical CNFs at r=1 and n=0..2,
+seven r=2 examples, 68,770 complete pointwise comparisons, and 946 single-block
+restrictions with 1,892 fiber-rank checks. It does not exhaust Cartesian
+products of restrictions across multiple blocks. The all-size statements
+depend on the written center-and-unit-flip proof.
+
+A separate conditional theorem assumes one uniform deterministic polynomial
+list generator for every current circuit, including circuits after parity
+cuts. On SAT inputs, at least one candidate A must lie inside the true hull
+and intersect the actual models. Low-dimensional enumeration and a
+deterministically chosen parity then find a model within at most m+1 rounds.
+The existence of such a generator is equivalent to P=NP. No general generator
+is supplied, and the theorem does not prove P=NP.
+
+The finite search audit uses exponential truth-table oracles: all 278 Boolean
+functions on m=0..3 inputs under two policies, eight m=4/5 examples, and explicit
+controls. Its 567 search calls include one deliberate false rejection under
+a violated hypothesis. There are 563 independent prefix-completion comparisons
+and 463 strict true-hull drops in valid SAT runs. Internal hull/basis helpers
+are shared within that checker; the prefix reference counts use direct mask
+enumeration. Neither affine checker imports Q1/Q2 helpers.
+
+Proofs, failure examples, exact scope, and independent automated mathematical
+review are in [the majority note](../research/candidate-screening/affine-hull-lift.zh-CN.md),
+[the conditional search note](../research/candidate-screening/candidate-hull-search.zh-CN.md),
+and [the review record](../research/candidate-screening/review.zh-CN.md).
+
 ## Review and open boundaries
 
-Source Q1 and Q2 notes record project-internal independent automated review.
+The selected notes record project-internal independent automated review.
 The public copy is revalidated separately. Neither process is external peer
 review or a formal proof of the Python implementation. There is no Lean proof
 or third-party formal-proof replay in this release.

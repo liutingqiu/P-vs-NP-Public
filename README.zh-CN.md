@@ -3,7 +3,7 @@
 [English](README.md) · [成果与边界](docs/STATUS.md) ·
 [复现方法](docs/REPRODUCING.md) · [参考文献](docs/REFERENCES.md)
 
-本仓库公开两个定义明确的局部课题及其证明、证书和核验程序。
+本仓库选编信息读取、多项式译码及 SAT 仿射结构中的明确命题、证明、证书和核验程序。
 **目前没有解决一般 P vs NP，没有给出一般电路下界或新的 SAT 时间界。**
 研究不预设 P = NP 或 P ≠ NP。
 
@@ -15,11 +15,19 @@
 - **Q2：局部几何加权次数。** 平均归一化加权次数至少为
   max(0,1−2r/L)，并处理有效地址坐标。它不能直接成为最终计数多项式
   的次数下界，也没有排除全部有限域算法。
+- **多数块 SAT 归约。** 宽度至多 6 的 CNF 即使承诺解集为空或具有完整
+  仿射包，SAT 仍 NP-hard。较大多数块在每块少量任意坐标固定后仍保留完整
+  仿射包；这不构成一般算法的时间下界。
+- **Fresh 仿射候选列表的条件搜索。** 每轮若有统一多项式生成器返回满足
+  指定语义保证的候选列表，就能确定性地找模型；该生成假设与 P=NP 等价。
+  没有实现一般生成器，有限测试通过指数真值表提供候选。
 
 阅读入口：[Q1 定义](research/first-question.zh-CN.md)、
 [Q1 结果](research/q1/result.zh-CN.md)、
 [Q2 次数证明](research/q2/degree-tradeoff.zh-CN.md)、
-[Q2 投影证明](research/q2/geometric-obstruction.zh-CN.md)。
+[Q2 投影证明](research/q2/geometric-obstruction.zh-CN.md)、
+[多数块归约](research/candidate-screening/affine-hull-lift.zh-CN.md)、
+[候选列表条件搜索](research/candidate-screening/candidate-hull-search.zh-CN.md)。
 
 ```bash
 python3 -B scripts/validate_release.py

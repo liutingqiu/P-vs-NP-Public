@@ -35,6 +35,26 @@ of all their claims.
   Lemmas 2.2–2.3, Theorem 4.1, Definition 4.2, and Lemma 4.3. Pair-product
   harmonic bases and common Johnson eigenspaces are classical. The Q1 verifier
   independently checks the actual finite basis rather than trusting this citation.
+- **S48 — Ludwig Leitmeir (2026).**
+  [Functional NP Query Compression Is Equivalent to P = NP](https://zenodo.org/records/24570685/files/functional-np-query-compression.pdf).
+  The selected research used the four-page manuscript dated 2026-11-26, read
+  all extracted pages, and visually checked physical page 2. The published
+  note reconstructs Lemma 2's list-to-search argument and states its exact
+  generator hypothesis. The larger query-compression chain is outside this
+  public result. The [author's companion repository](https://github.com/lleit/affine-hulls-and-np-query-compression)
+  is an original source, not evidence that this project has compiled or
+  verified its Lean files. No such replay, acceptance claim, or priority
+  adjudication is reported.
+- **S49 — Eli Ben-Sasson and Jakob Nordström (2010).**
+  [Understanding Space in Proof Complexity: Separations and Trade-offs via Substitutions](https://jakobnordstrom.se/docs/publications/UnderstandingSpaceECCC.pdf).
+  Author-hosted ECCC TR10-125 manuscript dated 2010-08-10, 62 physical pages.
+  Actual selected reading covered title metadata, physical page 7 section 2.1,
+  and physical pages 23–24 with Definition 3.14, Observation 3.15, threshold
+  CNFs, and Definition 3.16; physical page 23 was visually checked. CNF
+  substitution, SAT equivalence, and non-authoritarian majority are classical.
+  The full-affine-hull claim has a separate self-contained proof in this
+  distribution. The paper's proof-space lower bounds were not independently
+  reconstructed.
 
 Q2 uses standard finite abelian-group characters, binary-code duality, sparse
 support arguments, and projections. The release makes no priority claim for its

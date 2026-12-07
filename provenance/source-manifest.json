@@ -5,6 +5,13 @@
   "timezone": "Asia/Shanghai",
   "source_history_imported": false,
   "complete_source_review_claimed": false,
+  "additional_source_snapshots": [
+    {
+      "source_snapshot_commit": "8d7257c7a70a65d51b1d6de5b3a2783c63fff149",
+      "selection_date": "2026-12-07",
+      "selection_scope": "Majority-block affine-hull reduction and conditional fresh-candidate search, with their standalone finite checkers and reports"
+    }
+  ],
   "selected_files": [
     {
       "source_path": "scripts/solve_q1.py",
@@ -83,8 +90,75 @@
       "source_sha256": "c8a570b1300e0b6e1b242d569c566a89ff1f5da76b9a53700933022984aee193",
       "public_path": "docs/REFERENCES.md",
       "transformation": "selected scope rewritten for this distribution"
+    },
+    {
+      "source_path": "scripts/check_affine_hull_lift.py",
+      "source_commit": "8d7257c7a70a65d51b1d6de5b3a2783c63fff149",
+      "source_sha256": "e5dee35d5d67a820495a33d755152f0490c2be90e78c88447ada9193a70135a2",
+      "public_path": "scripts/check_affine_hull_lift.py",
+      "transformation": "byte-identical export"
+    },
+    {
+      "source_path": "scripts/check_candidate_hull_search.py",
+      "source_commit": "8d7257c7a70a65d51b1d6de5b3a2783c63fff149",
+      "source_sha256": "74300c5e3fdaf144b886915b7c62a177f1598fa6a6c38ee0af2ce807d28a552b",
+      "public_path": "scripts/check_candidate_hull_search.py",
+      "transformation": "byte-identical export"
+    },
+    {
+      "source_path": "research/candidate-screening/affine-hull-lift.zh-CN.md",
+      "source_commit": "8d7257c7a70a65d51b1d6de5b3a2783c63fff149",
+      "source_sha256": "139e1ab6491ef121b7e8f3ec5e4db7afe65f301dfdc4febb9ce09dc507a4a8a3",
+      "public_path": "research/candidate-screening/affine-hull-lift.zh-CN.md",
+      "transformation": "reader-facing rewrite; internal workflow removed; restriction thresholds and explicit-hull encoding clarified"
+    },
+    {
+      "source_path": "research/candidate-screening/candidate-hull-search.zh-CN.md",
+      "source_commit": "8d7257c7a70a65d51b1d6de5b3a2783c63fff149",
+      "source_sha256": "4d29d34aa522535a8783dc089ee7caf3279bd5728476f66e12e6e2671d843245",
+      "public_path": "research/candidate-screening/candidate-hull-search.zh-CN.md",
+      "transformation": "reader-facing rewrite; uniform generator hypothesis, terminal round, counterexample scope, and exponential test oracle clarified"
+    },
+    {
+      "source_path": "research/candidate-screening/affine-hull-lift-check.json",
+      "source_commit": "8d7257c7a70a65d51b1d6de5b3a2783c63fff149",
+      "source_sha256": "d765dc84c877c6ea5eb0bac3f5ed7869b750b3a633164b03777d895fe03db19b",
+      "public_path": "research/candidate-screening/affine-hull-lift-check.json",
+      "transformation": "regenerated public report; timing fields refreshed"
+    },
+    {
+      "source_path": "research/candidate-screening/candidate-hull-search-check.json",
+      "source_commit": "8d7257c7a70a65d51b1d6de5b3a2783c63fff149",
+      "source_sha256": "293637451491dda9fa56251fd39b124e75f9437577fc040dc3a54efc665b249c",
+      "public_path": "research/candidate-screening/candidate-hull-search-check.json",
+      "transformation": "regenerated public report; byte-identical to selected source report"
+    },
+    {
+      "source_path": "research/sources.json",
+      "source_commit": "8d7257c7a70a65d51b1d6de5b3a2783c63fff149",
+      "source_sha256": "5a365e6d335c26d60221e23cea962f1a30b1d0b27e5c66f34a955b94cdb8dc9e",
+      "public_path": "docs/REFERENCES.md",
+      "transformation": "selected S48/S49 metadata and actual reading scope rewritten with original-publication links; no PDFs exported"
     }
   ],
-  "new_public_material": "Public policy, status, reproduction and rights documentation, publication guards, release validation, and workflow were authored for this distribution.",
-  "unselected_material": "Earlier surveys and ongoing extensions are outside this selection and remain pending review."
+  "referenced_source_artifacts": [
+    {
+      "reference_id": "S48",
+      "source_commit": "8d7257c7a70a65d51b1d6de5b3a2783c63fff149",
+      "original_url": "https://zenodo.org/records/24570685/files/functional-np-query-compression.pdf",
+      "sha256": "c47c34f4cc5199299e7ad0b7c6dae954a67b857eea4b88a3ad4c3c3d2f0a752c",
+      "bytes": 62115,
+      "redistributed": false
+    },
+    {
+      "reference_id": "S49",
+      "source_commit": "8d7257c7a70a65d51b1d6de5b3a2783c63fff149",
+      "original_url": "https://jakobnordstrom.se/docs/publications/UnderstandingSpaceECCC.pdf",
+      "sha256": "2d89548f09d15dfa062add43a788fbb7ba9f481b56d260d8646662a1dc0ac077",
+      "bytes": 10108710,
+      "redistributed": false
+    }
+  ],
+  "new_public_material": "Public policy, status, reproduction and rights documentation, publication guards, release validation, and workflow were authored for this distribution. The 2026-12-07 affine review record was newly compiled from independent automated mathematical reviews and public-copy reproduction.",
+  "unselected_material": "Earlier surveys, other research extensions, and the larger query-compression discussion are outside these selections and remain pending review."
 }
