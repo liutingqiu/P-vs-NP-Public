@@ -1,5 +1,34 @@
 # Publication log
 
+## 2026-12-08 — Exact source projection and a 2-CNF boundary
+
+Selected the majority-closure and exact-projection argument and its existing
+independent semantic checker from fixed source snapshot
+`025168d4b5b7cee1d4e1ab5e0a64ad2861f09bea`. The public note is a self-contained
+rewrite of the selected mathematical scope; the checker is a byte-identical
+export. Exact fingerprints and transformations are in
+[source-manifest.json](source-manifest.json). Source history, administrative
+records, raw logs, and third-party PDFs are excluded.
+
+The bound quantifies over all exact source-projection extensions of the
+specified even-parity family, with arbitrary auxiliary variables. It does
+not quantify over arbitrary nonlinear decoding or single-witness conversions.
+The OR-chain parameter is tied to a fixed syntactic deletion definition.
+Polynomial bit length and a common fixed logarithmic budget are stated
+explicitly. No general SAT algorithm or running-time lower bound follows.
+
+The selected source has project-internal independent automated review. Public
+maintenance separately checked the mathematical argument and read the finite
+checker. Its actual reproduction covers q=1, two minimum backdoors and eight
+cofactors; the all-q statement depends on the written proof. The release
+validator now includes that checker. Actual command outcomes are in
+[validation.json](validation.json), with no formal proof replay claimed.
+
+All 20 earlier selected source fingerprints were rechecked against their
+original two snapshots and retained. New selection is not a complete baseline
+or chronological source review. Unselected extensions remain subject to
+separate review. Final remote and workflow outcomes are kept in local metadata.
+
 ## 2026-12-07 — Affine hulls and fresh-candidate search
 
 Selected the two self-contained affine-structure notes, their standalone

@@ -1,5 +1,12 @@
 # Reproducing the public checks
 
+The exact-projection selection additionally runs
+`python3 -B scripts/check_or_chain_semantics.py`. It exhausts one three-bit
+parity block and its 11-variable OR-chain target, including all minimum
+deletion backdoors and their cofactors. Its scope is q=1; the all-q bound
+depends on the written majority-closure proof. This checker is also included
+in the release validator below. Assertions must remain enabled.
+
 Use Python 3.11 or newer with its standard library and system IANA timezone
 data including Asia/Shanghai. This is available on the tested Linux environment
 and GitHub's Ubuntu runner. The mathematical programs require no external

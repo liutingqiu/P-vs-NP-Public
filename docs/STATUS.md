@@ -2,6 +2,7 @@
 
 Initial selected snapshot: 2026-12-04, Asia/Shanghai.
 Affine-structure selection added: 2026-12-07, Asia/Shanghai.
+Exact-projection selection added: 2026-12-08, Asia/Shanghai.
 **This project has not resolved the general P versus NP question.**
 
 ## Q1: exact integer coding problem
@@ -89,6 +90,26 @@ Proofs, failure examples, exact scope, and independent automated mathematical
 review are in [the majority note](../research/candidate-screening/affine-hull-lift.zh-CN.md),
 [the conditional search note](../research/candidate-screening/candidate-hull-search.zh-CN.md),
 and [the review record](../research/candidate-screening/review.zh-CN.md).
+
+## Exact source projection and 2-CNF
+
+For q disjoint three-bit even-parity blocks, every CNF extension whose source
+projection preserves all source models has deletion 2-CNF backdoor size at
+least q. The source formula itself attains q; the specified OR-chain encoding
+has size 2q under the fixed syntactic deletion definition. The proof uses
+majority closure and a bound on each branch image, with arbitrary auxiliary
+variables and possibly nonunique extensions.
+
+This excludes a common logarithmic backdoor budget for polynomial-length
+exact-projection extensions of that family. It allows arbitrary nonlinear
+decoders and transformations retaining only one source witness. The family
+itself is easy; no SAT running-time bound follows. The independently authored
+finite checker covers q=1 only: 8 source assignments, 2048 target assignments,
+two minimum backdoors, and eight cofactors. The all-q result relies on the
+[written proof](../research/candidate-screening/exact-projection-2cnf.zh-CN.md).
+Source review is project-internal automated review, followed by separate
+public proof reading and finite reproduction; no external or formal review
+is claimed.
 
 ## Review and open boundaries
 

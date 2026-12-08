@@ -10,6 +10,11 @@
       "source_snapshot_commit": "8d7257c7a70a65d51b1d6de5b3a2783c63fff149",
       "selection_date": "2026-12-07",
       "selection_scope": "Majority-block affine-hull reduction and conditional fresh-candidate search, with their standalone finite checkers and reports"
+    },
+    {
+      "source_snapshot_commit": "025168d4b5b7cee1d4e1ab5e0a64ad2861f09bea",
+      "selection_date": "2026-12-08",
+      "selection_scope": "Exact source-projection majority-closure bound and fixed OR-chain semantics; no endorsement of other results"
     }
   ],
   "selected_files": [
@@ -139,6 +144,27 @@
       "source_sha256": "5a365e6d335c26d60221e23cea962f1a30b1d0b27e5c66f34a955b94cdb8dc9e",
       "public_path": "docs/REFERENCES.md",
       "transformation": "selected S48/S49 metadata and actual reading scope rewritten with original-publication links; no PDFs exported"
+    },
+    {
+      "source_path": "research/candidate-screening/uniform-2cnf-generation-attempt.md",
+      "source_commit": "025168d4b5b7cee1d4e1ab5e0a64ad2861f09bea",
+      "source_sha256": "913b7dca8807c882dd5b6acc9b0674cf8090dc827d2a1b8c07bcf6b50d38f103",
+      "public_path": "research/candidate-screening/exact-projection-2cnf.zh-CN.md",
+      "transformation": "selected mathematical scope rewritten with self-contained definitions, proof, bit-cost and decoder boundaries; internal workflow and unselected arguments excluded"
+    },
+    {
+      "source_path": "research/reviews/uniform-2cnf-generation-review/REPORT.md",
+      "source_commit": "025168d4b5b7cee1d4e1ab5e0a64ad2861f09bea",
+      "source_sha256": "e2acc8380b075c583f1eb76f8a5348995c49acc8532f0cdff197dfca59e7e597",
+      "public_path": "research/candidate-screening/exact-projection-2cnf.zh-CN.md",
+      "transformation": "selected review conclusion and evidence scope summarized; internal discussion and raw logs excluded"
+    },
+    {
+      "source_path": "research/reviews/uniform-2cnf-generation-review/check_or_chain_semantics.py",
+      "source_commit": "025168d4b5b7cee1d4e1ab5e0a64ad2861f09bea",
+      "source_sha256": "98366f9e3829f51a5f80a33a917f744f96a4c52511770d7a16fb2d2e3a84cf20",
+      "public_path": "scripts/check_or_chain_semantics.py",
+      "transformation": "byte-identical export"
     }
   ],
   "referenced_source_artifacts": [
@@ -156,6 +182,15 @@
       "original_url": "https://jakobnordstrom.se/docs/publications/UnderstandingSpaceECCC.pdf",
       "sha256": "2d89548f09d15dfa062add43a788fbb7ba9f481b56d260d8646662a1dc0ac077",
       "bytes": 10108710,
+      "redistributed": false
+    },
+    {
+      "reference_id": "Schaefer1978",
+      "original_url": "https://www.khoury.northeastern.edu/home/lieber/courses/csg260/f06/materials/papers/max-sat/p216-schaefer.pdf",
+      "sha256": "19b30ef36869a7fa777a7d51d19ab1811a957f7479a423073a052b40f1319ef6",
+      "bytes": 1100724,
+      "retrieved_date": "2026-12-08",
+      "reading_scope": "Extracted title and abstract, and selected bijunctive relation and closure-lemma passages; no visual or full-paper audit",
       "redistributed": false
     }
   ],

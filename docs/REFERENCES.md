@@ -56,6 +56,19 @@ of all their claims.
   distribution. The paper's proof-space lower bounds were not independently
   reconstructed.
 
+## Majority closure background
+
+- **Thomas J. Schaefer (1978).**
+  [The Complexity of Satisfiability Problems](https://www.khoury.northeastern.edu/home/lieber/courses/csg260/f06/materials/papers/max-sat/p216-schaefer.pdf),
+  STOC 1978, pp. 216–226. Public maintenance retrieved the fixed 1,100,724-byte
+  PDF and inspected its extracted title, abstract, and selected bijunctive
+  relation and closure-lemma passages. This was selected text inspection,
+  without visual checking or a full classification-proof audit. The public
+  exact-projection note proves the needed closure direction directly and
+  does not use the full dichotomy theorem. The PDF fingerprint is retained
+  in provenance; the PDF is not redistributed. No priority claim is made for
+  the selected counting argument.
+
 Q2 uses standard finite abelian-group characters, binary-code duality, sparse
 support arguments, and projections. The release makes no priority claim for its
 formulas and has not completed a systematic novelty review. The publication

@@ -2,6 +2,24 @@
 
 Dates use Asia/Shanghai. This file is the entry point for public maintenance.
 
+## 2026-12-08 — Exact-projection representation boundary
+
+- Added a self-contained majority-closure proof: preserving every model of
+  q disjoint even-parity triples by exact source projection forces deletion
+  2-CNF backdoor size at least q, regardless of auxiliary extensions.
+- Separated the sharp bound from the specified OR-chain size 2q and from
+  arbitrary nonlinear decoding or retaining only one source witness.
+- Selected the standalone one-block semantic checker and reproduced its
+  2048 target assignments, two minimum backdoors, and eight cofactors.
+- Retained the two earlier fixed selections and verified all 20 recorded
+  source fingerprints. Other additions and baseline material remain subject
+  to separate review; this selection is not a complete source audit.
+
+The written proof, finite reproduction, and prior project-internal independent
+automated review are distinct evidence. No external peer review, formal kernel
+verification, comprehensive novelty judgment, or general P versus NP result
+is claimed. Exact source hashes and actual checks are recorded in provenance.
+
 ## 2026-12-07 — Affine structure and conditional SAT search
 
 - Added a self-contained majority-block reduction: width-six CNF SAT remains
