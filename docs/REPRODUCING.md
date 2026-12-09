@@ -7,6 +7,21 @@ deletion backdoors and their cofactors. Its scope is q=1; the all-q bound
 depends on the written majority-closure proof. This checker is also included
 in the release validator below. Assertions must remain enabled.
 
+The selected Mazor–Pass modules can be run directly:
+
+```bash
+python3 -B research/mazor-pass/sparsification-replay.py
+python3 -B research/mazor-pass/gir-counting-replay.py
+```
+
+These are finite reproductions of an Appendix A/Section 6 sparsification
+trajectory and a Section 4 integer-linear GIR interface. The latter accepts a
+GIR and does not construct one from a graph. Neither command reproduces the
+paper's complete Section 4–5 algorithm chain. The fixed source, module
+boundaries, and observed finite cases are described in the corresponding
+Mazor–Pass notes and `provenance/source-manifest.json`. The release validator
+reruns both selected modules.
+
 Use Python 3.11 or newer with its standard library and system IANA timezone
 data including Asia/Shanghai. This is available on the tested Linux environment
 and GitHub's Ubuntu runner. The mathematical programs require no external
@@ -32,9 +47,10 @@ The release command performs these checks in order:
    certificates, single-block restrictions, and five negative controls.
 7. Run `scripts/check_candidate_hull_search.py` for finite fresh-list search,
    exact Gaussian prefix counts, and explicit invalid-assumption examples.
-8. Run publication-guard tests and `scripts/check_workspace.py` for document
+8. Run the one-block OR-chain checker and both Mazor–Pass module reproductions.
+9. Run publication-guard tests and `scripts/check_workspace.py` for document
    links, source labels, Python syntax, JSON, and unchanged selected-source hashes.
-9. Write `provenance/validation.json` with commands, source fingerprints, and
+10. Write `provenance/validation.json` with commands, source fingerprints, and
    explicit evidence limits, then scan the public files and reachable history.
 
 The mathematical scripts write refreshed reports under `research/q1/`,

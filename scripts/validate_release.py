@@ -41,6 +41,8 @@ def main() -> int:
         ["scripts/check_affine_hull_lift.py"],
         ["scripts/check_candidate_hull_search.py"],
         ["scripts/check_or_chain_semantics.py"],
+        ["research/mazor-pass/sparsification-replay.py"],
+        ["research/mazor-pass/gir-counting-replay.py"],
         ["-m", "unittest", "discover", "-s", "tests", "-v"],
         ["scripts/check_workspace.py"],
         ["scripts/check_publication.py"],

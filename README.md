@@ -18,6 +18,8 @@ this project.
 | Q2: middle-layer address weights | Average normalized weighted degree ≥ max(0, 1 − 2r/L) | Written projection proof, exhaustive length-six row-space checks, and selected fiber evaluations |
 | Majority-block SAT reduction | Width-six CNF SAT remains NP-hard under the EMPTY-or-full-affine-hull promise; larger blocks preserve full hull under bounded coordinate restrictions | Self-contained reduction, written proof, and exact finite checks |
 | Fresh affine-candidate lists | A uniform polynomial-time generator with the specified good-candidate guarantee would yield polynomial-time SAT search | Conditional proof, explicit failure examples, and finite checks using an exponential test oracle; no general generator is implemented |
+| Mazor–Pass Appendix A and §6 modules | Fixed-source sparsification and bounded-occurrence interfaces | A full finite 19-leaf trajectory and direct OR-semantics checks on a 16-variable instance |
+| Mazor–Pass §4 counting interface | Exact integer-linear counting from supplied 2-local GIR inputs | Four finite fixtures, direct assignment enumeration, 2,304 truncated tables, and ten rejected invalid inputs |
 
 Start with the [Q1 definition](research/first-question.zh-CN.md),
 [Q1 result](research/q1/result.zh-CN.md),
@@ -43,6 +45,9 @@ truth tables and is not a polynomial-time candidate generator. There is no Lean 
 this release, and project-internal automated review is not external peer review.
 Classical spectral, character, and projection methods are attributed in the
 [references](docs/REFERENCES.md); no priority or originality claim is made.
+The selected Mazor–Pass modules do not reproduce the full Sections 4–5
+algorithm chain or a SAT/ETH conclusion. The counting module starts from a
+supplied GIR instance.
 
 This is a curated distribution with independent history. Publication records
 identify fixed source snapshots and selected-file hashes without importing

@@ -3,7 +3,7 @@
   "status": "passed",
   "script_sha256": "e5dee35d5d67a820495a33d755152f0490c2be90e78c88447ada9193a70135a2",
   "reproduction_command": "python3 -B scripts/check_affine_hull_lift.py",
-  "started_at_Asia_Shanghai": "2026-12-08T19:44:35+08:00",
+  "started_at_Asia_Shanghai": "2026-12-09T19:25:22+08:00",
   "scope": {
     "finite_only": true,
     "unbounded_proof_claimed": false,
@@ -1042,5 +1042,5 @@
     }
   ],
   "unexpected_errors": [],
-  "elapsed_seconds": 1.096409
+  "elapsed_seconds": 0.883661
 }

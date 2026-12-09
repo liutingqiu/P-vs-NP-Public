@@ -15,6 +15,16 @@
       "source_snapshot_commit": "025168d4b5b7cee1d4e1ab5e0a64ad2861f09bea",
       "selection_date": "2026-12-08",
       "selection_scope": "Exact source-projection majority-closure bound and fixed OR-chain semantics; no endorsement of other results"
+    },
+    {
+      "source_snapshot_commit": "360bd638498af74c714b9b9a1df44082787d884c",
+      "selection_date": "2026-12-09",
+      "selection_scope": "Appendix A sparsification and Section 6 bounded-occurrence interface"
+    },
+    {
+      "source_snapshot_commit": "e343e33b4abad821e6ddd5ad032bf0529e14f50c",
+      "selection_date": "2026-12-09",
+      "selection_scope": "Section 4 finite counting for supplied integer-linear GIR instances"
     }
   ],
   "selected_files": [
@@ -165,6 +175,48 @@
       "source_sha256": "98366f9e3829f51a5f80a33a917f744f96a4c52511770d7a16fb2d2e3a84cf20",
       "public_path": "scripts/check_or_chain_semantics.py",
       "transformation": "byte-identical export"
+    },
+    {
+      "source_path": "research/sota-mazor-pass-sparsification-20261209/replay.py",
+      "source_commit": "360bd638498af74c714b9b9a1df44082787d884c",
+      "source_sha256": "6163c5a52f8a9ac4df6ae801a2b6e3845d6bdfae126e7f82d3c19c42cf50b308",
+      "public_path": "research/mazor-pass/sparsification-replay.py",
+      "transformation": "adapted usage examples and citation, removed an internal reference in the output; algorithm and checks retained"
+    },
+    {
+      "source_path": "research/sota-mazor-pass-sparsification-20261209/RESULT.md",
+      "source_commit": "360bd638498af74c714b9b9a1df44082787d884c",
+      "source_sha256": "310d35a550e8b338493e8545e5f8c98047e35e650f21efae19d561278108468d",
+      "public_path": "research/mazor-pass/sparsification.zh-CN.md",
+      "transformation": "rewritten with input contract, finite evidence and the limits of the selected module"
+    },
+    {
+      "source_path": "research/sota-mazor-pass-sparsification-20261209/REVIEW.md",
+      "source_commit": "360bd638498af74c714b9b9a1df44082787d884c",
+      "source_sha256": "646de3774b1e70f34bb598df0e52ae94ea2591dfeb4752c328740e271c2601bd",
+      "public_path": "research/mazor-pass/sparsification.zh-CN.md",
+      "transformation": "selected project-internal independent automated review findings summarized"
+    },
+    {
+      "source_path": "research/sota-mazor-pass-gir-counting-20261209/replay.py",
+      "source_commit": "e343e33b4abad821e6ddd5ad032bf0529e14f50c",
+      "source_sha256": "3542c5dc65469cca69bd1825fdd3e9b6b84d045d7d37a3dc1dde35400392672e",
+      "public_path": "research/mazor-pass/gir-counting-replay.py",
+      "transformation": "adapted module docstring with citation and public usage; algorithm and checks retained"
+    },
+    {
+      "source_path": "research/sota-mazor-pass-gir-counting-20261209/RESULT.md",
+      "source_commit": "e343e33b4abad821e6ddd5ad032bf0529e14f50c",
+      "source_sha256": "9ae211f4585830f5bdc170b0dfa3977f53257fc4516a53766f0aabcef6d55e5c",
+      "public_path": "research/mazor-pass/gir-counting.zh-CN.md",
+      "transformation": "rewritten with input contract, finite evidence and the limits of the selected module"
+    },
+    {
+      "source_path": "research/sota-mazor-pass-gir-counting-20261209/REVIEW.md",
+      "source_commit": "e343e33b4abad821e6ddd5ad032bf0529e14f50c",
+      "source_sha256": "2fcd90809b43b9fc7225ab84a1d6d485639e5e91e2cac90847a4cbc0370abc04",
+      "public_path": "research/mazor-pass/gir-counting.zh-CN.md",
+      "transformation": "selected project-internal independent automated review findings summarized"
     }
   ],
   "referenced_source_artifacts": [
@@ -191,6 +243,15 @@
       "bytes": 1100724,
       "retrieved_date": "2026-12-08",
       "reading_scope": "Extracted title and abstract, and selected bijunctive relation and closure-lemma passages; no visual or full-paper audit",
+      "redistributed": false
+    },
+    {
+      "reference_id": "S30P",
+      "source_commit": "e343e33b4abad821e6ddd5ad032bf0529e14f50c",
+      "original_url": "https://eccc.weizmann.ac.il/report/2026/347/",
+      "sha256": "e65d8824e2c8770408e179c4694a956f17888a19a6babca8f0f20762b83b8786",
+      "bytes": 850037,
+      "reading_scope": "Archived version dated 2026-11-25; Appendix A, Sections 4 and 6, and selected Section 5 interfaces",
       "redistributed": false
     }
   ],

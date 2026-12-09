@@ -2,6 +2,27 @@
 
 Dates use Asia/Shanghai. This file is the entry point for public maintenance.
 
+## 2026-12-09 — Mazor–Pass module reproductions
+
+- Added reviewed, self-contained notes and fixed-source script exports for
+  the Appendix A sparsification routine and the integer-linear §4 GIR counter,
+  with public reproduction commands in `docs/REPRODUCING.md`.
+- Preserved the distinction between OR-equivalent leaves and additive counts,
+  the bounded-occurrence counting reduction, and the counter's explicit
+  integer-linear input contract.
+- Reported actual finite reproduction and independent project review while
+  leaving the unimplemented §4–§5 end-to-end chain and the general Boolean
+  P versus NP question open.
+- Both selected scripts and both reader notes are fingerprinted by source
+  commit and SHA-256. The full module fixtures are included in the release
+  validator. The GIR module begins from a supplied GIR and does not reproduce
+  the paper's graph-to-GIR construction. Earlier selections and the incomplete
+  source-review backlog remain in force.
+
+The source snapshot, transformations, and release check results are recorded
+in provenance. The archived paper was used because the ECCC endpoint could not
+be reached during this review; no claim is made that it is the latest version.
+
 ## 2026-12-08 — Exact-projection representation boundary
 
 - Added a self-contained majority-closure proof: preserving every model of

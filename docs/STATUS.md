@@ -3,6 +3,7 @@
 Initial selected snapshot: 2026-12-04, Asia/Shanghai.
 Affine-structure selection added: 2026-12-07, Asia/Shanghai.
 Exact-projection selection added: 2026-12-08, Asia/Shanghai.
+Mazor–Pass module reproductions added: 2026-12-09, Asia/Shanghai.
 **This project has not resolved the general P versus NP question.**
 
 ## Q1: exact integer coding problem
@@ -110,6 +111,19 @@ two minimum backdoors, and eight cofactors. The all-q result relies on the
 Source review is project-internal automated review, followed by separate
 public proof reading and finite reproduction; no external or formal review
 is claimed.
+
+## Mazor–Pass module reproductions
+
+The [3-CNF sparsification replay](../research/mazor-pass/sparsification.zh-CN.md)
+checks OR-equivalence across 65,536 assignments on one complete 19-leaf
+trajectory and checks the separate bounded-occurrence counting reduction.
+The [GIR counting replay](../research/mazor-pass/gir-counting.zh-CN.md)
+compares 2,304 truncated coefficient tables with direct enumeration on four
+fixtures for supplied integer-linear 2-local GIRs. The bound of the reproduction
+is the fixed-input interface. The graph-to-GIR construction, its uniform
+parameters, and the complete Sections 4–5 algorithm remain outside the verified
+scope. The selected evidence leaves the ETH and general P versus NP questions
+open.
 
 ## Review and open boundaries
 

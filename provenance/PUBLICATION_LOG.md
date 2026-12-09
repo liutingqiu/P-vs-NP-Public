@@ -1,5 +1,23 @@
 # Publication log
 
+## 2026-12-09 — Mazor–Pass module reproductions
+
+Selected two fixed-source implementations and rewrote their reader-facing
+scope from source snapshot `e343e33b4abad821e6ddd5ad032bf0529e14f50c` for the
+GIR counter and `360bd638498af74c714b9b9a1df44082787d884c` for sparsification.
+The script edits cover public usage examples, citations, and an output label.
+All transformations and fixed source hashes are in
+[source-manifest.json](source-manifest.json).
+
+The fixed outputs reproduce 37 nodes and 19 leaves with exhaustive semantics
+on 16 variables, and four GIR fixtures with 18 advice values and 2,304
+truncated coefficient tables. The release validator reran both modules and
+recorded the outcomes in [validation.json](validation.json). The public notes
+summarize separate project-internal automated reviews. The evidence covers
+the specified finite inputs and the supplied-GIR interface. The archived ECCC
+paper could not be checked against a current remote version on the review date.
+Other recent work and the older source backlog remain pending.
+
 ## 2026-12-08 — Exact source projection and a 2-CNF boundary
 
 Selected the majority-closure and exact-projection argument and its existing

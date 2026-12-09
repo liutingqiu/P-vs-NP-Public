@@ -9,10 +9,15 @@ of all their claims.
   [Counting from Geographic Information Retrieval: An Elementary Refutation of ETH](https://eccc.weizmann.ac.il/report/2026/347/).
   Original ECCC version, manuscript dated 2026-11-25. RIR/GIR definitions,
   affine decoding, and local address compatibility motivate the questions.
-  Project source notes reconstructed a fixed-parameter chain and inspected
-  selected formulas. Varying-parameter overhead and the whole preprint are not
-  certified by this public release. No SAT or ETH conclusion here depends on
-  accepting the full preprint.
+  The 2026-12-09 module selection reproduces Appendix A and Section 6's
+  sparsification trajectory and selected interfaces, plus finite Section 4
+  integer-linear GIR counting cases. The counter starts from a supplied GIR
+  and does not reproduce the graph-to-GIR construction or full Sections 4–5
+  chain. A fixed archived 18-page copy was inspected. ECCC download retrieval
+  failed during this review, so whether a newer version exists is unverified.
+  Varying-parameter overhead and the whole preprint are not certified by this
+  public release. No SAT or ETH conclusion here depends on accepting the full
+  preprint.
 - **S33 — Ishay Haviv (2018).**
   [On Minrank and the Lovász Theta Function](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.APPROX-RANDOM.2018.13).
   Selected Definitions 4/8/11, Lemmas 12/19, and Propositions 13/20 were read.
