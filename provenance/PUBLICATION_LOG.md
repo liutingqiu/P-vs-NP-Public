@@ -1,5 +1,27 @@
 # Publication log
 
+## 2026-12-10 — Boolean point-value representation example
+
+Selected one finite example and its standalone replay from fixed source
+snapshot `4842405cadd4924a94d4cec8a0165437b4089c7d`. The rewritten note states
+the three-block polynomial, exact perturbation, and limits of the example; the
+script's source fingerprint and transformation are in
+[source-manifest.json](source-manifest.json). The cited fixed paper is linked
+at its original location and is not redistributed.
+
+The replay exhausts all 4,096 Boolean assignments and separately computes the
+block-linear projection and degree-at-most-three truncation. The point values
+agree, while the specified coefficient changes from 1 to 0. This finite result
+does not imply that a general conversion is impossible, establish a new SAT
+time bound, or resolve P versus NP. Public source reading, finite computation,
+and any project-internal automated review are distinct evidence; no external
+peer review or Lean kernel replay is claimed.
+
+Unselected baseline material and the changed fingerprint of a previously
+selected reference entry remain in the local review backlog. The full-source
+review flag remains pending and no chronological source-review watermark is
+claimed. Final remote and workflow outcomes are held in local metadata.
+
 ## 2026-12-09 — Mazor–Pass module reproductions
 
 Selected two fixed-source implementations and rewrote their reader-facing

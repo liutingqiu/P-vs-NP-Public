@@ -43,6 +43,7 @@ def main() -> int:
         ["scripts/check_or_chain_semantics.py"],
         ["research/mazor-pass/sparsification-replay.py"],
         ["research/mazor-pass/gir-counting-replay.py"],
+        ["research/arithmetic-boolean/boolean-fiber-replay.py"],
         ["-m", "unittest", "discover", "-s", "tests", "-v"],
         ["scripts/check_workspace.py"],
         ["scripts/check_publication.py"],

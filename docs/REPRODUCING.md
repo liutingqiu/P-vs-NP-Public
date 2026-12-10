@@ -22,6 +22,17 @@ boundaries, and observed finite cases are described in the corresponding
 Mazor–Pass notes and `provenance/source-manifest.json`. The release validator
 reruns both selected modules.
 
+The Boolean point-value example can be reproduced with:
+
+```bash
+python3 -B research/arithmetic-boolean/boolean-fiber-replay.py
+```
+
+It exhausts the 12-variable Boolean cube, then checks the formal block-linear
+projection and degree-at-most-three truncation. This verifies the one fixed
+example only; the proof notes distinguish the written source claim from this
+finite computation.
+
 Use Python 3.11 or newer with its standard library and system IANA timezone
 data including Asia/Shanghai. This is available on the tested Linux environment
 and GitHub's Ubuntu runner. The mathematical programs require no external
@@ -47,7 +58,8 @@ The release command performs these checks in order:
    certificates, single-block restrictions, and five negative controls.
 7. Run `scripts/check_candidate_hull_search.py` for finite fresh-list search,
    exact Gaussian prefix counts, and explicit invalid-assumption examples.
-8. Run the one-block OR-chain checker and both Mazor–Pass module reproductions.
+8. Run the one-block OR-chain checker, both Mazor–Pass module reproductions,
+   and the Boolean point-value finite replay.
 9. Run publication-guard tests and `scripts/check_workspace.py` for document
    links, source labels, Python syntax, JSON, and unchanged selected-source hashes.
 10. Write `provenance/validation.json` with commands, source fingerprints, and
@@ -69,6 +81,7 @@ python3 -B scripts/check_binary_fiber_degree.py
 python3 -B scripts/check_binary_geometric_obstruction.py
 python3 -B scripts/check_affine_hull_lift.py
 python3 -B scripts/check_candidate_hull_search.py
+python3 -B research/arithmetic-boolean/boolean-fiber-replay.py
 python3 -B scripts/check_workspace.py
 python3 -B scripts/check_publication.py
 ```

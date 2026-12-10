@@ -2,6 +2,21 @@
 
 Dates use Asia/Shanghai. This file is the entry point for public maintenance.
 
+## 2026-12-10 — Boolean point-value representation example
+
+- Added a fixed three-block example where two formal polynomials agree on all
+  4,096 Boolean inputs but differ in a specified block-linear projection and
+  degree-at-most-three truncation. The finite replay checks point values and
+  formal monomial projections separately.
+- Rewrote the scope for this distribution and retained the distinction between
+  the cited arithmetic-circuit claim, this finite computation, and the
+  project's source review. This example does not establish a general Boolean
+  conversion barrier or a P versus NP result.
+- Fixed source hashes and transformations are recorded in provenance. Earlier
+  unselected source material and changes to a previously selected source
+  fingerprint remain on the local review backlog; the chronological review
+  watermark remains unset.
+
 ## 2026-12-09 — Mazor–Pass module reproductions
 
 - Added reviewed, self-contained notes and fixed-source script exports for

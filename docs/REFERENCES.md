@@ -74,6 +74,18 @@ of all their claims.
   in provenance; the PDF is not redistributed. No priority claim is made for
   the selected counting argument.
 
+## Boolean point-value representation example
+
+- **Anthropic, formal-math (fixed 2026 manuscript).**
+  [Fixed original paper](https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/vp-vnp/paper.pdf).
+  The 2026-12-10 selection reads Section 2.5, the network-polynomial definition
+  and three-block example in Appendix E.2, and the block-linear projection in
+  Lemma E.4. Public maintenance retrieved the fixed PDF and matched its hash
+  against the archived copy. These passages supply the finite representation
+  example only. This release does not independently certify the manuscript's
+  general lower-bound claims or replay its Lean development. No latest-version
+  claim or PDF redistribution is made.
+
 Q2 uses standard finite abelian-group characters, binary-code duality, sparse
 support arguments, and projections. The release makes no priority claim for its
 formulas and has not completed a systematic novelty review. The publication

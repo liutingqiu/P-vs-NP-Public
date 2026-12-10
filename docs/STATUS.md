@@ -4,6 +4,7 @@ Initial selected snapshot: 2026-12-04, Asia/Shanghai.
 Affine-structure selection added: 2026-12-07, Asia/Shanghai.
 Exact-projection selection added: 2026-12-08, Asia/Shanghai.
 Mazor–Pass module reproductions added: 2026-12-09, Asia/Shanghai.
+Boolean point-value representation example added: 2026-12-10, Asia/Shanghai.
 **This project has not resolved the general P versus NP question.**
 
 ## Q1: exact integer coding problem
@@ -124,6 +125,19 @@ is the fixed-input interface. The graph-to-GIR construction, its uniform
 parameters, and the complete Sections 4–5 algorithm remain outside the verified
 scope. The selected evidence leaves the ETH and general P versus NP questions
 open.
+
+## Boolean point values and formal polynomial parts
+
+For the fixed three-block network polynomial in
+[`boolean-fiber.zh-CN.md`](../research/arithmetic-boolean/boolean-fiber.zh-CN.md),
+adding `(x₁²−x₁)x₂x₃` preserves all 4,096 Boolean evaluations while changing
+the coefficient of `x₁x₂x₃` in both the block-linear projection and the
+degree-at-most-three truncation from 1 to 0. The standalone replay enumerates
+the complete Boolean cube and separately computes these formal projections.
+This is one finite representation example; it does not show that every
+possible Boolean-to-arithmetic conversion fails or that any general conversion
+is impossible. The cited paper's general lower-bound claims and formal proof
+are not independently replayed here.
 
 ## Review and open boundaries
 

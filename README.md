@@ -20,6 +20,7 @@ this project.
 | Fresh affine-candidate lists | A uniform polynomial-time generator with the specified good-candidate guarantee would yield polynomial-time SAT search | Conditional proof, explicit failure examples, and finite checks using an exponential test oracle; no general generator is implemented |
 | Mazor–Pass Appendix A and §6 modules | Fixed-source sparsification and bounded-occurrence interfaces | A full finite 19-leaf trajectory and direct OR-semantics checks on a 16-variable instance |
 | Mazor–Pass §4 counting interface | Exact integer-linear counting from supplied 2-local GIR inputs | Four finite fixtures, direct assignment enumeration, 2,304 truncated tables, and ten rejected invalid inputs |
+| Boolean point-value representation boundary | A fixed three-block example has identical Boolean values but different formal block-linear and low-degree parts | Exact replay over all 4,096 assignments; this does not establish a general conversion barrier |
 
 Start with the [Q1 definition](research/first-question.zh-CN.md),
 [Q1 result](research/q1/result.zh-CN.md),
@@ -28,6 +29,8 @@ Start with the [Q1 definition](research/first-question.zh-CN.md),
 The [majority-block reduction](research/candidate-screening/affine-hull-lift.zh-CN.md)
 and [conditional candidate-list search](research/candidate-screening/candidate-hull-search.zh-CN.md)
 explain what affine hulls do and do not provide for general SAT.
+The [Boolean point-value example](research/arithmetic-boolean/boolean-fiber.zh-CN.md)
+records a finite distinction between Boolean values and formal polynomial parts.
 Detailed proof notes are currently in Chinese.
 
 ```bash

@@ -25,6 +25,11 @@
       "source_snapshot_commit": "e343e33b4abad821e6ddd5ad032bf0529e14f50c",
       "selection_date": "2026-12-09",
       "selection_scope": "Section 4 finite counting for supplied integer-linear GIR instances"
+    },
+    {
+      "source_snapshot_commit": "4842405cadd4924a94d4cec8a0165437b4089c7d",
+      "selection_date": "2026-12-10",
+      "selection_scope": "One finite three-block Boolean point-value example and its standalone replay; no general conversion barrier"
     }
   ],
   "selected_files": [
@@ -217,6 +222,20 @@
       "source_sha256": "2fcd90809b43b9fc7225ab84a1d6d485639e5e91e2cac90847a4cbc0370abc04",
       "public_path": "research/mazor-pass/gir-counting.zh-CN.md",
       "transformation": "selected project-internal independent automated review findings summarized"
+    },
+    {
+      "source_path": "research/sota-arithmetic-boolean-20261209/author/replay.py",
+      "source_commit": "4842405cadd4924a94d4cec8a0165437b4089c7d",
+      "source_sha256": "82052d5aed322ff16e91692630d33e5da1d0c603c8d03dd2cf2fe8f99d658eee",
+      "public_path": "research/arithmetic-boolean/boolean-fiber-replay.py",
+      "transformation": "fixed-source replay with an attribution clarification in its module docstring; finite calculation retained"
+    },
+    {
+      "source_path": "research/sota-arithmetic-boolean-20261209/RESULT.md",
+      "source_commit": "4842405cadd4924a94d4cec8a0165437b4089c7d",
+      "source_sha256": "3aa5d716e51f8d1b8bf9a9f6e04618ae112f9824ebef67daf444d39a25203534",
+      "public_path": "research/arithmetic-boolean/boolean-fiber.zh-CN.md",
+      "transformation": "rewritten as a self-contained finite representation example; internal review, task history, and broad unverified conversion claims excluded"
     }
   ],
   "referenced_source_artifacts": [
@@ -252,6 +271,16 @@
       "sha256": "e65d8824e2c8770408e179c4694a956f17888a19a6babca8f0f20762b83b8786",
       "bytes": 850037,
       "reading_scope": "Archived version dated 2026-11-25; Appendix A, Sections 4 and 6, and selected Section 5 interfaces",
+      "redistributed": false
+    },
+    {
+      "reference_id": "Anthropic formal-math paper",
+      "source_commit": "4842405cadd4924a94d4cec8a0165437b4089c7d",
+      "original_url": "https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/vp-vnp/paper.pdf",
+      "sha256": "882f5eefb1e067cc8c99ddfe660c10d1d67f9fcee7b69364bd0bab06c0c1f97c",
+      "bytes": 1023554,
+      "retrieved_date": "2026-12-10",
+      "reading_scope": "Section 2.5 and Appendix E.2/E.4 for the finite Boolean-point/formal-projection example; no full-paper or Lean replay",
       "redistributed": false
     }
   ],

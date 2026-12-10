@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-09T19:25:21.210013+08:00",
+  "checked_at": "2026-12-10T19:14:55.266599+08:00",
   "status": "passed",
   "script_sha256": "928f895efd90c1b66c4cd96ead9e03576cf79c43696448124231d84fd33ae3cf",
   "arithmetic": "Exact rational evaluation-column elimination, literal Boolean inputs",
