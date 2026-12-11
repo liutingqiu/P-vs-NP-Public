@@ -86,6 +86,39 @@ of all their claims.
   general lower-bound claims or replay its Lean development. No latest-version
   claim or PDF redistribution is made.
 
+## Finite negation selection
+
+- **Gülce Kardeş, ECCC TR26-354.**
+  [Nearly Optimal Negation Bounds for Monotone Boolean Functions](https://eccc.weizmann.ac.il/report/2026/354/).
+  Fixed manuscript dated 2026-11-27. Public maintenance read Theorem 1.4,
+  Lemma 5.1 and the selected Section 6 proofs. The detailed construction uses
+  sparse admissible lengths; the note explains the broader introductory
+  quantifier discrepancy. This is not a current-version or full-paper audit.
+- **Jarosław Błasiok and Linus Meierhöfer (2025).**
+  [Hardness of Clique Approximation for Monotone Circuits](https://doi.org/10.4230/LIPIcs.CCC.2025.4),
+  CCC 2025, 4:1–4:20. The fixed formal version's Corollary 5 is an external
+  lower-bound dependency. Public maintenance checked its stated corollary;
+  earlier project review covered additional proof passages. Neither supplies
+  independent certification of the sunflower core or all varying-parameter
+  conditions. An unsupported project parameter derivation was withdrawn.
+- **Michael J. Fischer (1975).**
+  [The Complexity of Negation-Limited Networks — A Brief Survey](https://doi.org/10.1007/3-540-07407-4_9),
+  LNCS 33, pp. 71–82. Public maintenance checked the fixed p.80 sorted-input
+  recursion. Existing project review separately read the DAG model and
+  Lemmas 18–19. The selected finite DAG reproduces a classical interface,
+  without claiming independent certification of the general inverter.
+- **A. A. Markov (1958).**
+  [On the Inversion Complexity of a System of Functions](https://doi.org/10.1145/320941.320945),
+  JACM 5(4), pp. 331–334. Used through the fixed paper's inversion/decrease
+  formula. The original text was not obtained in the dependency review;
+  metadata and Fischer's discussion do not replace its proof or model audit.
+- **Dunne/Jukna pseudo-complement background.**
+  [Jukna's author-hosted supplement](https://web.vu.lt/mif/s.jukna/boolean/ceilings.html)
+  and [Dunne's 1996 paper](https://web.vu.lt/mif/s.jukna/boolean/Dunne-ceilings.pdf)
+  supplied specified passages for earlier project-internal interface review.
+  Public maintenance did not reread these entire sources or the cited
+  1984/1988 originals. The complete converter remains unverified.
+
 Q2 uses standard finite abelian-group characters, binary-code duality, sparse
 support arguments, and projections. The release makes no priority claim for its
 formulas and has not completed a systematic novelty review. The publication

@@ -1,5 +1,41 @@
 # Publication log
 
+## 2026-12-11 — Finite negation replay and partial dependency review
+
+Selected the TR26-354 finite replay, independently authored checker, and
+reader-facing mathematical scope from fixed source snapshot
+`b434bc8ba21d9fc424b4e7abf4f5544e29eab189`. Selected the revised partial
+dependency audit and its existing project-internal independent automated
+review from `6f188b3765591bf543278536e48603f8adf1c31a`. Seven source-file
+hashes, transformations, and three non-redistributed paper fingerprints are
+recorded in [source-manifest.json](source-manifest.json).
+
+The new note preserves the single-output shared DAG model, all NOT costs,
+ordinary bit encoding, sparse admissible lengths, external theorem dependence,
+and the exact Fisch−1 existence quantifier. It records the withdrawal of an
+unsupported BM25 asymptotic derivation; the revised audit cites the published
+corollary without claiming independent certification of its core or common
+gamma condition. Markov's original proof and the online current version remain
+unknown. The complete general converter has not been implemented or verified.
+
+Public maintenance read the selected source files and specified fixed-paper
+passages, replayed both source programs separately, and matched the author's
+frozen stdout. The public adaptation removes its archive-ledger/PDF precondition
+and changes two output labels; mathematical computation is retained. The
+independent checker is byte-identical. The source dependency-parameter replay
+also matched its frozen stdout, but is not exported or counted as asymptotic
+evidence. Both selected public programs are included in the release validator;
+actual outcomes are in [validation.json](validation.json).
+
+Finite n=7/15 descent, rank, reconstruction, projection and sorted-complement
+checks do not prove the cited all-size lower bound, NP-completeness, or the
+general converter. Existing independent automated review, public code reading,
+and actual finite reproduction are separate evidence. No external peer review,
+formal kernel replay, novelty judgment, general separation or new SAT time
+bound is claimed. All other unselected material and changed reference bytes
+remain on the local review backlog; the chronological watermark stays unset.
+Final remote and workflow outcomes remain in local Git metadata.
+
 ## 2026-12-10 — Boolean point-value representation example
 
 Selected one finite example and its standalone replay from fixed source

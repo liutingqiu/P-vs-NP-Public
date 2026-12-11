@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-10T19:14:55.095909+08:00",
+  "checked_at": "2026-12-11T16:25:30.566820+08:00",
   "certificate_sha256": "1a791d33854be3eadcb630c939e3b78a3da862b20de53aae26cbe54355b388e2",
   "method": "Independent verifier on in-memory altered copies; original unchanged. Negative checks are not a proof of verifier correctness.",
   "mutations": [

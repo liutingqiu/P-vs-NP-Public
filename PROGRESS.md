@@ -2,6 +2,22 @@
 
 Dates use Asia/Shanghai. This file is the entry point for public maintenance.
 
+## 2026-12-11 — Finite negation replay and dependency limits
+
+- Added a self-contained Section 6 replay and a separately authored finite
+  checker for the fixed TR26-354 construction. Both cover n=7 and 15; the
+  first also checks 511 sorted-input complement states with explicit DAG costs.
+- Rewrote the sparse-length quantifier, gate model, graph projection, and
+  Fisch−1 existence boundary. The asymptotic lower bound is a cited restricted
+  circuit result, rather than a consequence of the finite computations.
+- Recorded the withdrawal of an unsupported BM25 parameter derivation and
+  the limited acceptance of the revised partial dependency audit. Markov's
+  original proof, external cores, the current online version, and the complete
+  converter remain unverified. No general P versus NP result is claimed.
+- Selected seven fixed-source files with exact hashes and retained all other
+  baseline and recent material in the local backlog. The full-source review
+  remains pending and the chronological watermark remains unset.
+
 ## 2026-12-10 — Boolean point-value representation example
 
 - Added a fixed three-block example where two formal polynomials agree on all

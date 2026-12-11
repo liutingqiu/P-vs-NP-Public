@@ -38,6 +38,21 @@ data including Asia/Shanghai. This is available on the tested Linux environment
 and GitHub's Ubuntu runner. The mathematical programs require no external
 Python packages, network access, archived paper files, or theorem prover.
 
+The finite negation selection has two separately executed programs:
+
+```bash
+python3 -B research/negation-bounds/finite-replay.py
+python3 -B research/negation-bounds/independent-check.py
+```
+
+They check the specified n=7/15 instances, graph projections, and parameter
+identities. The first additionally checks rank/T/G formulas and 511 sorted
+complement inputs using an explicit DAG. The second imports neither the first
+nor its fixtures. Their overlapping coverage is not additive. Neither proves
+the cited asymptotic lower bound, external theorem cores, or the complete
+general converter. The note records the withdrawn unsupported parameter
+derivation and the remaining dependency limits.
+
 ```bash
 git clone https://github.com/liutingqiu/P-vs-NP-Public.git
 cd P-vs-NP-Public
@@ -59,7 +74,7 @@ The release command performs these checks in order:
 7. Run `scripts/check_candidate_hull_search.py` for finite fresh-list search,
    exact Gaussian prefix counts, and explicit invalid-assumption examples.
 8. Run the one-block OR-chain checker, both Mazor–Pass module reproductions,
-   and the Boolean point-value finite replay.
+   the Boolean point-value finite replay, and both finite negation programs.
 9. Run publication-guard tests and `scripts/check_workspace.py` for document
    links, source labels, Python syntax, JSON, and unchanged selected-source hashes.
 10. Write `provenance/validation.json` with commands, source fingerprints, and

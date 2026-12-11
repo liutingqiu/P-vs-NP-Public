@@ -21,6 +21,7 @@ this project.
 | Mazor–Pass Appendix A and §6 modules | Fixed-source sparsification and bounded-occurrence interfaces | A full finite 19-leaf trajectory and direct OR-semantics checks on a 16-variable instance |
 | Mazor–Pass §4 counting interface | Exact integer-linear counting from supplied 2-local GIR inputs | Four finite fixtures, direct assignment enumeration, 2,304 truncated tables, and ten rejected invalid inputs |
 | Boolean point-value representation boundary | A fixed three-block example has identical Boolean values but different formal block-linear and low-degree parts | Exact replay over all 4,096 assignments; this does not establish a general conversion barrier |
+| TR26-354 finite negation construction | Sparse-length scope, fixed graph restrictions and sorted-complement DAG costs | Two separately authored finite programs; partial dependency review retains external cores and the full converter as unverified |
 
 Start with the [Q1 definition](research/first-question.zh-CN.md),
 [Q1 result](research/q1/result.zh-CN.md),
@@ -31,6 +32,9 @@ and [conditional candidate-list search](research/candidate-screening/candidate-h
 explain what affine hulls do and do not provide for general SAT.
 The [Boolean point-value example](research/arithmetic-boolean/boolean-fiber.zh-CN.md)
 records a finite distinction between Boolean values and formal polynomial parts.
+The [finite negation note](research/negation-bounds/finite-negation.zh-CN.md)
+separates the cited restricted lower bound from finite checks and records a
+withdrawn unsupported dependency derivation.
 Detailed proof notes are currently in Chinese.
 
 ```bash

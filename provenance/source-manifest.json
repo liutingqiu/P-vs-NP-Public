@@ -30,6 +30,16 @@
       "source_snapshot_commit": "4842405cadd4924a94d4cec8a0165437b4089c7d",
       "selection_date": "2026-12-10",
       "selection_scope": "One finite three-block Boolean point-value example and its standalone replay; no general conversion barrier"
+    },
+    {
+      "source_snapshot_commit": "b434bc8ba21d9fc424b4e7abf4f5544e29eab189",
+      "selection_date": "2026-12-11",
+      "selection_scope": "Section 6 finite negation replay, independently authored checker, sparse-length scope and selected existing review; no general theorem certification"
+    },
+    {
+      "source_snapshot_commit": "6f188b3765591bf543278536e48603f8adf1c31a",
+      "selection_date": "2026-12-11",
+      "selection_scope": "Selected partial dependency audit, withdrawn unsupported BM25 derivation and limited review acceptance; external cores and full converter remain unverified"
     }
   ],
   "selected_files": [
@@ -236,6 +246,55 @@
       "source_sha256": "3aa5d716e51f8d1b8bf9a9f6e04618ae112f9824ebef67daf444d39a25203534",
       "public_path": "research/arithmetic-boolean/boolean-fiber.zh-CN.md",
       "transformation": "rewritten as a self-contained finite representation example; internal review, task history, and broad unverified conversion claims excluded"
+    },
+    {
+      "source_path": "research/sota-tr264-20261210/author/replay.py",
+      "source_commit": "b434bc8ba21d9fc424b4e7abf4f5544e29eab189",
+      "source_sha256": "c018663d4d80dd8f51bf176cf160406a6acf81c14896886d85df7e6b69daad71",
+      "public_path": "research/negation-bounds/finite-replay.py",
+      "transformation": "removed local archive-ledger/PDF precondition and its imports; changed two output labels; mathematical computation retained"
+    },
+    {
+      "source_path": "research/sota-tr264-20261210/reviewer/check_tr26_354.py",
+      "source_commit": "b434bc8ba21d9fc424b4e7abf4f5544e29eab189",
+      "source_sha256": "cf941e2f3a7d07dda67b0671aa72c647051e5478b10b3541060cee58e81cabe9",
+      "public_path": "research/negation-bounds/independent-check.py",
+      "transformation": "byte-identical export"
+    },
+    {
+      "source_path": "research/sota-tr264-20261210/author/RESULT.md",
+      "source_commit": "b434bc8ba21d9fc424b4e7abf4f5544e29eab189",
+      "source_sha256": "9e4e9715770c3694c00c415732dc7992023e5bc56822e11fab58931ef9738855",
+      "public_path": "research/negation-bounds/finite-negation.zh-CN.md",
+      "transformation": "rewritten with sparse-length quantifiers, explicit gate and bit costs, finite evidence and unverified dependency limits"
+    },
+    {
+      "source_path": "research/sota-tr264-20261210/author/AUDIT.md",
+      "source_commit": "b434bc8ba21d9fc424b4e7abf4f5544e29eab189",
+      "source_sha256": "ed706861d1eb57f61b8e7f4d6839053d80b9f479554362ac979045ea70af865a",
+      "public_path": "research/negation-bounds/finite-negation.zh-CN.md",
+      "transformation": "selected definitions and projection/rank interfaces rewritten; internal workflow, logs, full ledger and unsupported general conclusions excluded"
+    },
+    {
+      "source_path": "research/sota-tr264-20261210/reviewer/REVIEW.md",
+      "source_commit": "b434bc8ba21d9fc424b4e7abf4f5544e29eab189",
+      "source_sha256": "f608dd02545c0fa36ebbce11e9dcebd25a7e6349164b1e0f33287659a218400b",
+      "public_path": "research/negation-bounds/finite-negation.zh-CN.md",
+      "transformation": "selected project-internal independent automated review scope summarized; historical administrative records excluded"
+    },
+    {
+      "source_path": "research/sota-tr264-dependency-audit-20261211/author/RESULT.md",
+      "source_commit": "6f188b3765591bf543278536e48603f8adf1c31a",
+      "source_sha256": "b178882d8eb92f48c899c7d6fd7b9dfd618a7d9def71a9104aa7711604755285",
+      "public_path": "research/negation-bounds/finite-negation.zh-CN.md",
+      "transformation": "selected partial dependency interfaces and withdrawal of unsupported BM25 parameter derivation rewritten; no independent general-theorem certification claimed"
+    },
+    {
+      "source_path": "research/sota-tr264-dependency-audit-20261211/reviewer/REVIEW.md",
+      "source_commit": "6f188b3765591bf543278536e48603f8adf1c31a",
+      "source_sha256": "a91c55c128f37eb4f8f26b91d614f666862052907686304979efb3c0adb6c71c",
+      "public_path": "research/negation-bounds/finite-negation.zh-CN.md",
+      "transformation": "summarized limited acceptance of the revised dependency audit and remaining unknowns; internal dialogue and historical workflow excluded"
     }
   ],
   "referenced_source_artifacts": [
@@ -281,6 +340,33 @@
       "bytes": 1023554,
       "retrieved_date": "2026-12-10",
       "reading_scope": "Section 2.5 and Appendix E.2/E.4 for the finite Boolean-point/formal-projection example; no full-paper or Lean replay",
+      "redistributed": false
+    },
+    {
+      "reference_id": "TR26-354",
+      "source_commit": "b434bc8ba21d9fc424b4e7abf4f5544e29eab189",
+      "original_url": "https://eccc.weizmann.ac.il/report/2026/354/",
+      "sha256": "c1715141b60fefaaf15a2fc677f859b5521fd6c4dff8ec41a53ba5e6cac40b6f",
+      "bytes": 532897,
+      "reading_scope": "Fixed manuscript dated 2026-11-27: Theorem 1.4, Lemma 5.1 and selected Section 6 proofs; no current-version or full-paper certification",
+      "redistributed": false
+    },
+    {
+      "reference_id": "BM25",
+      "source_commit": "6f188b3765591bf543278536e48603f8adf1c31a",
+      "original_url": "https://doi.org/10.4230/LIPIcs.CCC.2025.4",
+      "sha256": "4749c4b2e9772744bc1a3cc76aa61f4353d3bb215d647ecd8cf4b88fb96b0c01",
+      "bytes": 899309,
+      "reading_scope": "Fixed formal version: Corollary 5 and its external-dependency status; no sunflower-core or varying-parameter gamma certification",
+      "redistributed": false
+    },
+    {
+      "reference_id": "Fischer1975",
+      "source_commit": "6f188b3765591bf543278536e48603f8adf1c31a",
+      "original_url": "https://doi.org/10.1007/3-540-07407-4_9",
+      "sha256": "e519ff8e2b83e3e63654224ea25546f44a700a43e9baf868f702576755278a33",
+      "bytes": 727657,
+      "reading_scope": "Fixed formal version: selected sorted-complement recursion passages; earlier project review separately covers model and Lemmas 18-19; no general inverter certification",
       "redistributed": false
     }
   ],

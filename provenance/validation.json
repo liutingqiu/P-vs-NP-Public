@@ -1,6 +1,6 @@
 {
   "status": "passed",
-  "checked_at_utc": "2026-12-10T11:14:54.193045+00:00",
+  "checked_at_utc": "2026-12-11T08:25:28.986289+00:00",
   "python_version": "3.14.4",
   "arithmetic": "exact integers, rational Fractions, and finite fields",
   "steps": [
@@ -98,6 +98,22 @@
       "command": [
         "python3",
         "-B",
+        "research/negation-bounds/finite-replay.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "python3",
+        "-B",
+        "research/negation-bounds/independent-check.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "python3",
+        "-B",
         "-m",
         "unittest",
         "discover",
@@ -126,18 +142,18 @@
   ],
   "source_sha256": {
     "AGENTS.md": "411abfb28838047a93bc0f3f11a21b04be63c4975d038053668763ce31252d3d",
-    "PROGRESS.md": "da3713ebb56901ed79c5116707242f048745ea6d19f54a2954d27b7c87b23f66",
-    "README.md": "f289ef75b75f36f063b677b32925cdd85c7eba98ef53a2eb633bdef5a2d64a52",
-    "README.zh-CN.md": "5e8b6eb265cbca4961f21826da7eec8e167e2d1cfc29ae2af0ff9773dc2cb534",
+    "PROGRESS.md": "253f81f799606db573a0c808e94f19720fc135c35ccaf869cc38734ffa2cb35b",
+    "README.md": "e5d0943b63f87b44e66b1c7ea31a746bb0008f0201aea4409075a1f8fe96ff87",
+    "README.zh-CN.md": "c2584a1a33fabdbd1658afbcff869b12db08bee17a92ac10868c33bd8b284d58",
     "docs/PUBLICATION_POLICY.md": "4e6ebeb2326279613330a0628646654574f765f6e345440291f0e3a2486bdabd",
-    "docs/REFERENCES.md": "173882fdf9a14029ed1745daa3f0525518cd2868970f582a4d2c37c21e1cbbd9",
-    "docs/REPRODUCING.md": "a0005fcb82234c4cb84b4604377434b747184aa10c2af43f9471c895ad6a7769",
+    "docs/REFERENCES.md": "694e3ddb1f9fa07038251271ca5961b9f218ce29bb8aca08a5ee2a7504f2ae85",
+    "docs/REPRODUCING.md": "c86145949981f09ba14e35ec1f48f894865cf41b6014461ebba968ac8cc342e1",
     "docs/RIGHTS.md": "d96839abde69c6927395b963582dc713c29f6b2bc6216691d90d80dcb545a5eb",
-    "docs/STATUS.md": "f940184537ecb5b23a4a6f4fb2297e7d19077e0734685d9ae1a56342294dd2a8",
-    "provenance/PUBLICATION_LOG.md": "f371a90bf045c7fabecc49efccf65eb094d0c105058d918e9dc60cc6c00f2986",
+    "docs/STATUS.md": "98a3132dae95ac9a8877217a79dd5319322e65cc455a72857f02856e991f1431",
+    "provenance/PUBLICATION_LOG.md": "fe89095891fe0ca2ab0b89f3560d56cac63b1ee3e2c57e0c2041f2e6707634e5",
     "research/arithmetic-boolean/boolean-fiber-replay.py": "e542eed86cb342adaf16055a1fabf393df0d7e4410fc4ed5778d665af4db33be",
     "research/arithmetic-boolean/boolean-fiber.zh-CN.md": "91e8df0a8d9df4b4daee7886c0ca9fd1a6124723bbe33bf7b7799272b27546cb",
-    "research/candidate-screening/affine-hull-lift-check.json": "c7d4d5f901ea73ef8ff4c41dc3321ce4a11fb9f446f663363a8e3c84e2507528",
+    "research/candidate-screening/affine-hull-lift-check.json": "f239464e355e8a84e6defb303fe1f292265ac310b0630e838eeff86157f6c1c5",
     "research/candidate-screening/affine-hull-lift.zh-CN.md": "46a6871c3115fafad4c9e7e4faeeb0546dba8a7e797b17811b0ef9b9ed9b186a",
     "research/candidate-screening/candidate-hull-search-check.json": "293637451491dda9fa56251fd39b124e75f9437577fc040dc3a54efc665b249c",
     "research/candidate-screening/candidate-hull-search.zh-CN.md": "aec4015fdd107f3ac8de45a86d8b39fb00c5265f557933c4bc63ba88cfd22515",
@@ -148,15 +164,18 @@
     "research/mazor-pass/gir-counting.zh-CN.md": "b5342f011b650e412b5c06ac3bc74d2ce40b485c4cbc8378b5beeabc3660895d",
     "research/mazor-pass/sparsification-replay.py": "243745f70248e2c9ea5a835fac0cce380ef18b5d34c64ef3064a7a459c9a5ff9",
     "research/mazor-pass/sparsification.zh-CN.md": "eea0087e3bb487dd93313dc847da7c753a7eaef64cf64103c3c27eca7c61fa6f",
+    "research/negation-bounds/finite-negation.zh-CN.md": "adeb7ce2d2ebf31fded7d2b40ab42d04d946dfd3b7695fe2e07a71d41c91ed11",
+    "research/negation-bounds/finite-replay.py": "6df3bf6ac7a593b99ee0d3fe91865a2f251f994d5c124771a56631c9e38f5e68",
+    "research/negation-bounds/independent-check.py": "cf941e2f3a7d07dda67b0671aa72c647051e5478b10b3541060cee58e81cabe9",
     "research/q1/certificate.json": "1a791d33854be3eadcb630c939e3b78a3da862b20de53aae26cbe54355b388e2",
     "research/q1/independent-review.zh-CN.md": "e5084e310cd05af3bb21b941c8fc60a7cae749d758806e162b5f6e362ff2bad3",
     "research/q1/prior-art.json": "00393f0bf4fd5077d09cbf02ce5a86d6b91c8b6b44dbf764cd8d97e7d216571d",
-    "research/q1/rejection-checks.json": "a55e862c39dfdb2b2f9c7ccfe5335d9135ad94e05353077590b5db18f3701d29",
+    "research/q1/rejection-checks.json": "bdd58e0afad6a16ccb1c203eb4cb8d7c85cea584462975a88788c8781deb6a40",
     "research/q1/result.zh-CN.md": "d1fcd62e5d92231816c73f90d115170c6107692af0fccf198d5753eca6577a0d",
-    "research/q1/verification.json": "7316293d46159214b5bcce704b18762011e7b91820d25cbff511979a8ba74ce5",
+    "research/q1/verification.json": "2d5d3a981a3c296b58390b05dc354d848fd80834a61f85a9907bf3eed6e3afe2",
     "research/q2/degree-tradeoff.zh-CN.md": "d623e37fee6a21a697717853622c098773ae78b8cbcca944b921ec04b03e7abf",
-    "research/q2/finite-audit.json": "d704ca643b014f28cf8ecd0f456706f0ed36b94d057621d36423f134472e7e6c",
-    "research/q2/geometric-audit.json": "47df4e04a52bfc24fe328ff8d19766fccb5884906d1dba2018ac09764e0c5993",
+    "research/q2/finite-audit.json": "7d8fc9d1d165e4801c6c5c3d87484a0cd465180e05b18b4853c9e5f6401a8123",
+    "research/q2/geometric-audit.json": "ee53b435df5b7e05e38ae9bc78d2fe67bf687d2784d8ef3c7d980e78bca7d4fd",
     "research/q2/geometric-obstruction.zh-CN.md": "62d3bc8b4f1b3fc2669c7c8554ac011d05a4c65dafe481ea25d54dd43ed0696a",
     "research/q2/review.zh-CN.md": "9bf2fc4884829ea55388472e7595397bddf8438af46a6939a6b018bdf30bbe17",
     "scripts/check_affine_hull_lift.py": "e5dee35d5d67a820495a33d755152f0490c2be90e78c88447ada9193a70135a2",
@@ -168,7 +187,7 @@
     "scripts/check_q1_rejections.py": "5212483550f9ad4a4b821f9d7495d5f39f6b103b228f0a0fe8d0aae9c1c5c11a",
     "scripts/check_workspace.py": "e886188fe363f7b838d66b62437fac1f84bb6d6a7c05e77ba6afcf67dd9b2741",
     "scripts/solve_q1.py": "4ba912aa9f848481d60521c3427fbca25736995e909f102de779cada8ac730ee",
-    "scripts/validate_release.py": "47509f1d9a73d5c3cc2f6923d23280244d0cd8d1fee73a596de12d47510508e0",
+    "scripts/validate_release.py": "40e61d458aefa13ff0d4b74fde472dafe6dfc765540528a2824a544d526785cc",
     "scripts/verify_q1.py": "c771ee60a502705842c9bab5faedeb41790c6eb337fa8d6e923fe37b03c6a829",
     "tests/test_publication.py": "8883b0bcba1a987bf2cb7f4eb5c6dfcc0fd8b6b0df68a987da9146e054d32824"
   },

@@ -28,6 +28,9 @@
 - **布尔点值与形式部分的边界。** 一个固定三块例子在全部 4,096 个布尔
   输入上取值相同，但逐块线性部分和低次数截断不同。这只说明该有限例中的
   点值不足以确定指定形式部分，不说明一般转换不存在。
+- **有限 NOT 构造与依赖边界。** 两个分别编写的程序复现 TR26-354 指定小实例、
+  图限制和排序求补 DAG。所引下界只采用稀疏长度量词；部分依赖审查撤回了未经
+  支持的渐近推导，未认证外部核心、Markov 原文或完整一般转换器。
 
 阅读入口：[Q1 定义](research/first-question.zh-CN.md)、
 [Q1 结果](research/q1/result.zh-CN.md)、
@@ -35,7 +38,8 @@
 [Q2 投影证明](research/q2/geometric-obstruction.zh-CN.md)、
 [多数块归约](research/candidate-screening/affine-hull-lift.zh-CN.md)、
 [候选列表条件搜索](research/candidate-screening/candidate-hull-search.zh-CN.md)、
-[布尔点值有限例子](research/arithmetic-boolean/boolean-fiber.zh-CN.md)。
+[布尔点值有限例子](research/arithmetic-boolean/boolean-fiber.zh-CN.md)、
+[有限 NOT 复现与依赖边界](research/negation-bounds/finite-negation.zh-CN.md)。
 
 ```bash
 python3 -B scripts/validate_release.py

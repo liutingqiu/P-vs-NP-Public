@@ -5,6 +5,7 @@ Affine-structure selection added: 2026-12-07, Asia/Shanghai.
 Exact-projection selection added: 2026-12-08, Asia/Shanghai.
 Mazor–Pass module reproductions added: 2026-12-09, Asia/Shanghai.
 Boolean point-value representation example added: 2026-12-10, Asia/Shanghai.
+Finite negation replay and dependency limits added: 2026-12-11, Asia/Shanghai.
 **This project has not resolved the general P versus NP question.**
 
 ## Q1: exact integer coding problem
@@ -138,6 +139,31 @@ This is one finite representation example; it does not show that every
 possible Boolean-to-arithmetic conversion fails or that any general conversion
 is impossible. The cited paper's general lower-bound claims and formal proof
 are not independently replayed here.
+
+## Finite negation replay and dependency limits
+
+The [TR26-354 selection](../research/negation-bounds/finite-negation.zh-CN.md)
+defines a single-output shared AND₂/OR₂/NOT₁ DAG with all NOT gates counted.
+Its finite programs separately check the n=7 and 15 construction, descent
+counts, and graph restrictions; the main replay also checks rank/T/G
+reconstruction and 511 sorted-input complement states. The second checker
+is independently authored and does not import the first. Their overlapping
+coverage is not added together.
+
+The fixed paper's asymptotic lower bound is cited only at sufficiently large
+admissible lengths n=2^m−1. Other lengths are constant zero. It depends on
+external results; the finite programs do not certify it. The revised partial
+dependency audit withdrew an unsupported BM25 parameter derivation and retains
+the published corollary as an external dependency. Its limited project-internal
+review does not certify the sunflower core, a common varying-parameter gamma
+condition, Markov's original proof, the current online version, or the full
+general circuit converter.
+
+The Fisch−1 statement concerns existence of a single-output NP family whose
+restricted complexity is finite at every length but has no uniform polynomial
+bound. It is not an established lower bound for the fixed explicit family.
+No new general circuit lower bound, SAT time bound, or P versus NP solution
+follows from this selection.
 
 ## Review and open boundaries
 
